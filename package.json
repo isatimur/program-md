@@ -1,0 +1,53 @@
+{
+  "name": "program-md",
+  "version": "0.1.0",
+  "description": "Give your agent the running order and the people, get a printed programme for your concert, play or ceremony. Agent skill and zero-dependency Node CLI.",
+  "type": "module",
+  "bin": {
+    "program-md": "cli/program-md.mjs"
+  },
+  "files": [
+    "cli",
+    "schema",
+    "skills",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node scripts/check-repo.mjs",
+    "print-check": "node scripts/print-check.mjs",
+    "site": "node scripts/build-site.mjs",
+    "og": "node scripts/og/render-og.mjs",
+    "shots": "node scripts/shoot-site.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "programme",
+    "program",
+    "booklet",
+    "concert",
+    "playbill",
+    "print",
+    "html",
+    "pdf",
+    "agent-skill",
+    "claude-code",
+    "claude-skill",
+    "skills",
+    "cli"
+  ],
+  "author": "Timur Isachenko (https://github.com/isatimur)",
+  "homepage": "https://isatimur.github.io/program-md/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isatimur/program-md.git"
+  },
+  "bugs": {
+    "url": "https://github.com/isatimur/program-md/issues"
+  },
+  "license": "MIT"
+}

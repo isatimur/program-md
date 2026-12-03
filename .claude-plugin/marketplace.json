@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "program-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Give your agent the running order and the people, get a printed programme for your concert, play or ceremony. Install via /plugin marketplace add isatimur/program-md or npx skills add isatimur/program-md.",
+  "plugins": [
+    {
+      "name": "program-md",
+      "source": "./",
+      "description": "program-md skill: rough notes → JSON → validate → theme previews → one print-ready HTML file.",
+      "homepage": "https://isatimur.github.io/program-md/",
+      "license": "MIT",
+      "keywords": ["print", "html", "pdf", "agent-skill"]
+    }
+  ]
+}

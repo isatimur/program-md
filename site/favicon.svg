@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>program-md</title>
+  <rect x="4" y="4" width="56" height="56" rx="10" fill="#0e0f11"/>
+  <path d="M32 14v38" stroke="#d8f246" stroke-width="3" stroke-linecap="round"/>
+  <path d="M32 14H14a4 4 0 0 0-4 4v28a4 4 0 0 0 4 4h18M32 14h18a4 4 0 0 1 4 4v28a4 4 0 0 1-4 4H32" fill="none" stroke="#f2efe7" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M17 24h9M17 31h9M17 38h6M38 24h9M38 31h9M38 38h6" stroke="#9b9da4" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

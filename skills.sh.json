@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Programme",
+      "description": "Give your agent the running order and the people, get a printed programme for your concert, play or ceremony.",
+      "skills": ["program-md"]
+    }
+  ]
+}

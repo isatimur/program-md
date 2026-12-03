@@ -1,0 +1,48 @@
+{
+  "$schema": "../schema/program-md.schema.json",
+  "kind": "concert",
+  "theme": "recital",
+  "paper": "a4",
+  "lang": "en",
+  "event": {
+    "title": "Spring Recital",
+    "subtitle": "Songs and tunes from our young players",
+    "organiser": "Fernbank Music School",
+    "date": "2027-05-08",
+    "time": "14:00",
+    "timezone": "Europe/London",
+    "venue": "Fernbank Community Hall",
+    "webUrl": "https://example.com/fernbank/recital"
+  },
+  "welcome": "Hello, and welcome! Everyone playing today has practised hard. Some of them are playing in front of an audience for the very first time.\n\nPlease save your clapping for the end of each piece, and cheer as loudly as you like.",
+  "items": [
+    { "title": "Twinkle, Twinkle, Little Star", "by": "Traditional", "performers": "Poppy, violin", "minutes": 2 },
+    { "title": "Ode to Joy", "by": "Ludwig van Beethoven", "performers": "Arjun and Mia, piano duet", "minutes": 3 },
+    { "title": "Minuet in G", "by": "Christian Petzold", "performers": "Hugo, flute", "minutes": 3 },
+    { "type": "song", "title": "Row, Row, Row Your Boat", "by": "Traditional", "performers": "The Fernbank Little Choir", "minutes": 4, "text": "Row, row, row your boat,\nGently down the stream.\nMerrily, merrily, merrily, merrily,\nLife is but a dream." },
+    { "title": "Greensleeves", "by": "Traditional", "performers": "Zainab, guitar", "minutes": 3 },
+    { "type": "interval", "minutes": 10 },
+    { "title": "Für Elise", "by": "Ludwig van Beethoven", "performers": "Tilly, piano", "minutes": 3 },
+    { "title": "The Entertainer", "by": "Scott Joplin", "performers": "Oliver, piano", "minutes": 4 },
+    { "title": "Frère Jacques", "by": "Traditional", "performers": "The recorder group", "minutes": 3 },
+    { "title": "Ode to Joy, all together", "by": "Ludwig van Beethoven", "performers": "Everyone, with the audience humming", "minutes": 3 }
+  ],
+  "people": [
+    {
+      "heading": "Our teachers",
+      "members": [
+        { "name": "Ms Rosalie Kerr", "role": "Piano" },
+        { "name": "Mr Anil Chandra", "role": "Violin and recorder" },
+        { "name": "Ms Joanna Pike", "role": "Flute and singing" },
+        { "name": "Mr Felix Bauer", "role": "Guitar" }
+      ]
+    }
+  ],
+  "crew": [
+    { "role": "Compere", "name": "Ms Rosalie Kerr" },
+    { "role": "Page turners", "name": "Grade 8 students" },
+    { "role": "Tea and squash", "name": "Fernbank parents" }
+  ],
+  "acknowledgements": "Thank you to the hall committee for lending us the piano, and to every family who drove, waited and listened.",
+  "sponsors": ["Fernbank Community Hall", "Pike & Daughters Piano Tuners"]
+}

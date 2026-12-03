@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "program-md",
+  "displayName": "Programme",
+  "version": "0.1.0",
+  "description": "Give your agent the running order and the people, get a printed programme for your concert, play or ceremony. One HTML file, print-ready, with themes. Install: /plugin marketplace add isatimur/program-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/program-md/",
+  "repository": "https://github.com/isatimur/program-md",
+  "license": "MIT",
+  "keywords": ["programme", "booklet", "concert", "playbill", "print", "agent-skill", "claude-code", "claude-skill"]
+}

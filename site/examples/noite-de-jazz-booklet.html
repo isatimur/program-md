@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="pt-PT" dir="ltr" data-fit="pending" data-pages="8" data-sheets="2" data-format="booklet">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noite de Jazz · Programa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap">
+<style>
+@page{size:297mm 210mm;margin:0}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#cdcec9;color:#111;font:15px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+.stage{display:flex;flex-direction:column;align-items:center;gap:30px;padding:28px 16px 64px}
+.stage.reading{flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:26px}
+.guide{max-width:46em;text-align:center;color:#33352f;font-size:14px;line-height:1.5}
+.guide b{font-weight:600}
+.spread-wrap{display:flex;flex-direction:column;align-items:center;gap:8px}
+.spread-wrap>p{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4b4d46}
+.spread{display:flex;flex:none;width:var(--sw);height:var(--ph);box-shadow:0 1px 2px rgba(0,0,0,.12),0 18px 42px rgba(0,0,0,.2)}
+.page{position:relative;flex:none;width:var(--pw);height:var(--ph);overflow:hidden;font-size:calc(var(--k) * var(--scale,1) * var(--base,9.5pt));line-height:1.4;
+  background:var(--paper);color:var(--ink);font-family:var(--text);overflow-wrap:anywhere;font-kerning:normal;font-variant-numeric:lining-nums}
+.stage.reading .page,.stage.single .page{box-shadow:0 1px 2px rgba(0,0,0,.12),0 18px 42px rgba(0,0,0,.2)}
+.page-sheet{width:var(--pw);height:var(--ph);font-size:calc(var(--k) * var(--scale,1) * var(--base,8.4pt))}
+.art{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.p-inner{position:absolute;inset:0;display:flex;flex-direction:column;padding:var(--pt,3.4em) var(--pout,3.8em) var(--pb,4.2em) var(--pin,4.6em)}
+.page[data-side=left] .p-inner{padding-left:var(--pout,3.8em);padding-right:var(--pin,4.6em)}
+.runhead{flex:none;margin-bottom:1.8em;text-align:center}
+.p-main{flex:1 1 auto;min-height:0;overflow:hidden}
+.folio{position:absolute;bottom:1.9em;font-variant-numeric:lining-nums}
+.page[data-side=right] .folio{right:var(--pout,3.8em)}
+.page[data-side=left] .folio{left:var(--pout,3.8em)}
+.cover,.back{position:absolute;inset:0;display:flex;flex-direction:column;overflow:hidden}
+.blk-h{font-size:1em}
+.prose p+p{margin-top:.7em}
+.glance{margin-bottom:1.8em}
+.glance dl{display:grid;grid-template-columns:auto 1fr;gap:.55em 1.2em;margin-top:1em}
+.g-row{display:contents}
+.glance dt{white-space:nowrap}
+.welcome,.thanks,.contents{margin-bottom:1.8em}
+.welcome .prose,.thanks .prose{margin-top:.9em}
+.contents ol{list-style:none;margin-top:1em}
+.contents a{display:flex;align-items:baseline;gap:.6em;color:inherit;text-decoration:none;padding:.28em 0}
+.c-lead{flex:1;min-width:1em;border-bottom:1px dotted currentColor;opacity:.4;transform:translateY(-.25em)}
+.sec{display:block;margin:0 0 1.1em}
+.sec-s{display:block}
+.entry{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:1.1em;margin-bottom:1.15em;break-inside:avoid}
+.entry.has-time{grid-template-columns:auto minmax(0,1fr) auto}
+.e-main{min-width:0}
+.e-dur,.e-time{white-space:nowrap}
+.e-text{margin-top:.55em}
+.e-text .stanza+.stanza{margin-top:.6em}
+.e-note{margin-top:.45em}
+.e-note p+p{margin-top:.5em}
+.interval{display:flex;align-items:center;justify-content:space-between;gap:1em;margin:0 0 1.15em}
+.group{margin-bottom:1.5em}
+.g-head small{font-weight:400;opacity:.65;margin-inline-start:.6em}
+.roll{list-style:none;margin-top:.8em}
+.group .roll{columns:var(--cols,1);column-gap:2.2em}
+.p{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .55em;break-inside:avoid;padding:.1em 0}
+.p-name{order:1}
+.p-lead{order:2;display:none;flex:1 1 1em;min-width:1em;align-self:end;margin-bottom:.35em}
+.p-role{order:3}
+.p-bio{order:4;flex-basis:100%;margin-top:.15em}
+.qr{width:7.2em;height:7.2em}
+.qr-svg{display:block;width:100%;height:100%}
+.lines{margin-top:1.2em;height:calc(100% - 3em);background-image:linear-gradient(to bottom,transparent calc(100% - 1px),currentColor 0);background-size:100% 2.1em;opacity:.22}
+.s-inner{position:absolute;inset:0;display:flex;flex-direction:column;padding:var(--spt,3.2em) var(--spx,3.4em)}
+.s-cols{flex:1 1 auto;min-height:0;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:0 2.6em;align-content:start}
+.s-order,.s-side{min-width:0}
+.s-foot{flex:none}
+.s-foot .b-qr{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;column-gap:.9em;align-items:center;justify-items:start}
+.s-foot .qr{grid-row:1/3}
+.s-foot .b-url{word-break:break-all}
+.s-run{max-width:55%}
+.page-sheet .entry{margin-bottom:.8em}
+.page-sheet .group{margin-bottom:1.1em}
+.page-sheet .group .roll{columns:1}
+.preview{display:flex;flex-direction:column;align-items:center;gap:14px}
+.preview-pair{display:flex;gap:16px;align-items:flex-start}
+.preview figcaption{font:600 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#55584f;font-weight:400}
+@media screen and (max-width:900px){.stage{padding-left:6px;padding-right:6px}}
+@media print{
+  html,body{background:none;width:auto;height:auto}
+  .stage,.stage.reading,.stage.single{display:block;padding:0;gap:0}
+  .guide,.spread-wrap>p,.preview figcaption{display:none}
+  .spread-wrap{display:block}
+  .spread,.stage.reading .page,.stage.single .page{box-shadow:none}
+  .spread-wrap,.stage.reading .page,.stage.single .page{break-after:page;break-inside:avoid}
+  .spread-wrap:last-child,.stage.reading .page:last-child,.stage.single .page:last-child{break-after:auto}
+}
+.theme-jazz{--paper:#f1efe9;--ink:#0e0f12;--muted:#55565c;--accent:#c27a00;--amber:#f2a007;--blue:#2447d1;--line:#cfcbc0;
+  --display:"Anton","Impact","Arial Narrow",sans-serif;--text:"Barlow Condensed","Arial Narrow",sans-serif;--base:11pt;--cols:2}
+.theme-jazz.web{--paper:#0e0f12;--ink:#f1efe9;--muted:#a9a8a2;--accent:#f2a007;--line:#2a2b30}
+.theme-jazz .page-cover,.theme-jazz .page-back{background:#0c0c0e;color:#f1efe9}
+.theme-jazz .cover{justify-content:flex-start;align-items:flex-start;text-align:left;padding:4.2em 3.6em 3.4em;z-index:1}
+.theme-jazz .c-kind{font-family:var(--display);letter-spacing:.14em;text-transform:uppercase;background:var(--amber);color:#0c0c0e;padding:.25em .8em .1em;font-size:1.05em}
+.theme-jazz .c-title{margin-top:.55em;font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:4.6em;line-height:.92;letter-spacing:.005em;color:#f1efe9;text-wrap:balance;max-width:7em}
+.theme-jazz .c-sub{margin-top:.7em;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:1.25em;color:var(--amber)}
+.theme-jazz .c-meta{position:absolute;left:2.88em;bottom:3.6em;display:grid;gap:.1em;font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:1.25em}
+.theme-jazz .c-date{color:#f1efe9}
+.theme-jazz .c-venue{color:var(--amber)}
+.theme-jazz .c-org{position:absolute;left:4.24em;bottom:2em;letter-spacing:.2em;text-transform:uppercase;font-size:.85em;color:#a9a8a2}
+.theme-jazz .back{justify-content:flex-start;align-items:flex-start;gap:1.8em;padding:4em 3.6em;z-index:1}
+.theme-jazz .b-sponsors h2{font-family:var(--display);font-weight:400;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);font-size:1.3em}
+.theme-jazz .b-sponsors ul{list-style:none;margin-top:.4em;font-weight:600;font-size:1.2em;text-transform:uppercase;letter-spacing:.08em}
+.theme-jazz .b-qr{display:grid;gap:.5em;justify-items:start}
+.theme-jazz .qr{width:8em;height:8em;padding:.5em;background:#f1efe9}
+.theme-jazz .b-qr-cap{font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
+.theme-jazz .b-url{color:#c9c8c2;letter-spacing:.06em}
+.theme-jazz .b-foot{position:absolute;right:3.6em;bottom:3.4em;text-align:right;letter-spacing:.14em;text-transform:uppercase;font-weight:600;font-size:.95em;color:#f1efe9}
+.theme-jazz .runhead{font-family:var(--display);letter-spacing:.14em;text-transform:uppercase;font-size:.95em;text-align:left;border-bottom:.3em solid var(--ink);padding-bottom:.35em}
+.theme-jazz .folio{font-family:var(--display);font-size:1.1em;color:var(--blue)}
+.theme-jazz .blk-h{font-family:var(--display);font-weight:400;letter-spacing:.1em;text-transform:uppercase;font-size:1.5em;line-height:1;display:flex;align-items:center;gap:.5em}
+.theme-jazz .blk-h::before{content:"";width:.5em;height:.5em;background:var(--blue);flex:none}
+.theme-jazz .blk-h small{font-family:var(--text);font-size:.5em;letter-spacing:.14em;color:var(--muted)}
+.theme-jazz .glance dt{font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);font-size:.95em}
+.theme-jazz .glance dd{font-weight:600;font-size:1.05em}
+.theme-jazz .contents a{font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.theme-jazz .c-n{font-family:var(--display);color:var(--blue)}
+.theme-jazz .welcome .prose,.theme-jazz .thanks .prose{font-weight:500;font-size:1.05em}
+.theme-jazz .sec{margin:1.2em 0 1em;background:var(--ink);color:var(--paper);padding:.35em .7em .15em;display:flex;align-items:baseline;gap:.8em}
+.theme-jazz .sec-t{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.08em;font-size:1.8em;line-height:1.1}
+.theme-jazz .sec-s{font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);font-size:.95em}
+.theme-jazz .entry,.theme-jazz .entry.has-time{grid-template-columns:3.4em minmax(0,1fr) auto;border-bottom:1px solid var(--line);padding-bottom:.8em;margin-bottom:.9em}
+.theme-jazz .entry::before{content:attr(data-n);grid-column:1;grid-row:1;font-family:var(--display);font-size:2.3em;line-height:.95;color:var(--amber);-webkit-text-stroke:1px var(--ink)}
+.theme-jazz .entry.has-time::before{display:none}
+.theme-jazz .e-main{grid-column:2}
+.theme-jazz .entry>.e-time{grid-column:1;font-family:var(--display);font-size:1.5em;line-height:1.1;color:var(--blue)}
+.theme-jazz .entry>.e-dur{grid-column:3}
+.theme-jazz .e-kind{font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:.8em;color:var(--blue)}
+.theme-jazz .e-title{font-weight:700;text-transform:uppercase;letter-spacing:.02em;font-size:1.7em;line-height:1}
+.theme-jazz .e-sub{color:var(--muted);font-weight:500}
+.theme-jazz .e-by{font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);font-size:.95em;margin-top:.15em}
+.theme-jazz .e-perf{font-weight:500;margin-top:.1em}
+.theme-jazz .e-dur{font-family:var(--display);font-size:1.1em;color:var(--ink);letter-spacing:.05em;white-space:nowrap}
+.theme-jazz .e-note{font-weight:500;font-size:.98em}
+.theme-jazz .e-text{font-weight:500;font-style:italic;font-size:1em}
+.theme-jazz .interval{background:var(--amber);color:#0c0c0e;padding:.35em .8em .2em;font-family:var(--display);letter-spacing:.2em;text-transform:uppercase;font-size:1.25em;margin:1em 0 1.1em}
+.theme-jazz .roll{margin-top:.7em}
+.theme-jazz .p{border-bottom:1px solid var(--line);padding:.18em 0}
+.theme-jazz .p-name{font-weight:700;letter-spacing:.04em;text-transform:uppercase}
+.theme-jazz .p-role{color:var(--muted);font-weight:500;letter-spacing:.06em;text-transform:uppercase;font-size:.85em;margin-inline-start:auto}
+.theme-jazz .p-bio{font-weight:500;color:var(--muted);font-size:.92em}
+.theme-jazz .group-crew .roll{columns:1}
+.theme-jazz .lines{color:var(--ink)}
+.theme-jazz .cover-sheet{display:block;background:#0c0c0e;color:#f1efe9;margin:-3.2em -3.4em 1.3em;padding:1.8em 3.4em 1.4em;border-bottom:.5em solid var(--amber);min-height:9em}
+.theme-jazz .cover-sheet .c-title{font-size:3.4em;max-width:none}
+.theme-jazz .cover-sheet .c-kind{display:inline-block}
+.theme-jazz .cover-sheet .c-meta{position:static;display:flex;flex-wrap:wrap;gap:.2em 1.6em;margin-top:.8em;font-size:1.05em}
+.theme-jazz .cover-sheet .c-org{position:static;margin-top:.6em}
+.theme-jazz .page-sheet{--base:9.2pt}
+.theme-jazz .page-sheet .p{padding:.05em 0}
+.theme-jazz .page-sheet .group{margin-bottom:.8em}
+.theme-jazz .page-sheet .roll{margin-top:.4em}
+.theme-jazz .cover-sheet{min-height:0;padding-top:1.3em;padding-bottom:1.1em;margin-bottom:1em}
+.theme-jazz .cover-sheet .c-title{font-size:2.9em}
+.theme-jazz .page-sheet .entry,.theme-jazz .page-sheet .entry.has-time{padding-bottom:.5em;margin-bottom:.6em}
+.theme-jazz .page-sheet .entry::before{font-size:1.9em}
+.theme-jazz .page-sheet .e-title{font-size:1.4em}
+.theme-jazz .page-sheet .sec{margin:.9em 0 .7em}
+.theme-jazz .page-sheet .sec-t{font-size:1.4em}
+.theme-jazz .page-sheet .b-sponsors ul{display:flex;flex-wrap:wrap;gap:.1em 1.2em}
+.theme-jazz .s-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:1.4em;border-top:.3em solid var(--ink);padding-top:.7em;margin-top:.8em;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.theme-jazz .s-foot .qr{width:5em;height:5em;padding:0;background:none}
+.theme-jazz .s-foot .b-qr{text-align:start}
+.theme-jazz .s-foot .b-qr-cap{color:var(--blue)}
+.theme-jazz .s-foot .b-url{color:var(--muted)}
+.theme-jazz .w-hero{background:#0c0c0e;color:#f1efe9;padding:3.2rem 0 3rem;min-height:26rem}
+.theme-jazz .web-cover{display:grid;grid-template-columns:minmax(0,1fr);justify-items:start;min-height:20rem}
+.theme-jazz .w-hero .c-title{font-size:clamp(3.2rem,19vw,4.6rem);max-width:none}
+.theme-jazz .w-hero .c-meta{position:static;margin-top:1.6rem;font-size:1.1rem;background:rgba(12,12,14,.78);padding:.5rem .8rem;margin-inline:-.8rem}
+.theme-jazz .w-hero .c-run{margin-top:1rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--amber);font-size:.9rem}
+.theme-jazz .w-nav{background:#0e0f12}
+.theme-jazz .w-nav a{border-radius:0;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.85rem;border-color:var(--amber);color:var(--amber)}
+.theme-jazz .w-sec .blk-h{margin-bottom:.6rem}
+.theme-jazz.web .entry,.theme-jazz.web .entry.has-time{border-top:1px solid var(--line);border-bottom:0;padding:1rem 0}
+.theme-jazz.web .e-title{font-size:1.6rem}
+.theme-jazz.web .sec{margin:1.4rem 0 .6rem}
+.theme-jazz.web .p{border-top:1px solid var(--line);border-bottom:0}
+.theme-jazz.web .interval{margin:.8rem 0}
+.theme-jazz .e-more summary{color:var(--amber);font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.theme-jazz .w-foot .cal{border-radius:0;color:var(--amber);letter-spacing:.14em;text-transform:uppercase}
+</style>
+</head>
+<body>
+<div class="doc theme-jazz" style="--pw:148.5mm;--ph:210mm;--sw:297mm;--k:1.0000"><main class="stage"><p class="guide"><b>Print this file double-sided on A4, flipping on the short edge, then fold the stack in half and staple the fold.</b> The pages are already in sheet order: 8 pages on 2 sheets, folded to A5. Set margins to None and turn background graphics on.</p>
+<div class="spread-wrap"><p>Sheet 1 of 2 · front</p><div class="spread" dir="ltr" data-pages="8,1"><section class="page page-back" id="page-8" data-page="8" data-side="left"><div class="art" aria-hidden="true"><svg viewBox="0 0 100 140" preserveAspectRatio="xMidYMid slice"><rect width="100" height="140" fill="#0c0c0e"/><circle cx="8" cy="126" r="48" fill="#16205f"/><circle cx="8" cy="126" r="45.0" fill="none" stroke="#3552d8" stroke-width=".22" opacity=".55"/><circle cx="8" cy="126" r="41.6" fill="none" stroke="#3552d8" stroke-width=".22" opacity=".55"/><circle cx="8" cy="126" r="38.2" fill="none" stroke="#3552d8" stroke-width=".22" opacity=".55"/><circle cx="8" cy="126" r="34.8" fill="none" stroke="#3552d8" stroke-width=".22" opacity=".55"/><circle cx="8" cy="126" r="31.4" fill="none" stroke="#3552d8" stroke-width=".22" opacity=".55"/><circle cx="8" cy="126" r="28.0" fill="none" stroke="#3552d8" stroke-width=".22" opacity=".55"/><circle cx="8" cy="126" r="24.6" fill="none" stroke="#3552d8" stroke-width=".22" opacity=".55"/><circle cx="8" cy="126" r="21.2" fill="none" stroke="#3552d8" stroke-width=".22" opacity=".55"/><path d="M-25.599999999999994 92.4A48 48 0 0 1 41.599999999999994 92.4" fill="none" stroke="#fff" stroke-width=".35" opacity=".2"/><circle cx="8" cy="126" r="16" fill="#f2a007"/><circle cx="8" cy="126" r="15" fill="none" stroke="#0c0c0e" stroke-width=".25" opacity=".6"/><circle cx="8" cy="126" r="1.8" fill="#0c0c0e"/><rect x="0" y="136.8" width="100" height="3.2" fill="#f2a007"/></svg></div><div class="back fit"><div class="b-sponsors"><h2 class="blk-h">Apoios</h2><ul><li dir="auto">Tipografia da Ribeira</li><li dir="auto">Cervejeira Cais Velho</li></ul></div><div class="b-qr"><div class="qr"><svg class="qr-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges" role="img"><title>Leia este programa no telemóvel</title><rect width="33" height="33" fill="#f1efe9"/><path d="M2 2h7v1h-7zM10 2h2v1h-2zM13 2h1v1h-1zM15 2h3v1h-3zM19 2h4v1h-4zM24 2h7v1h-7zM2 3h1v1h-1zM8 3h1v1h-1zM10 3h2v1h-2zM13 3h1v1h-1zM15 3h1v1h-1zM18 3h3v1h-3zM22 3h1v1h-1zM24 3h1v1h-1zM30 3h1v1h-1zM2 4h1v1h-1zM4 4h3v1h-3zM8 4h1v1h-1zM13 4h1v1h-1zM18 4h1v1h-1zM20 4h1v1h-1zM24 4h1v1h-1zM26 4h3v1h-3zM30 4h1v1h-1zM2 5h1v1h-1zM4 5h3v1h-3zM8 5h1v1h-1zM10 5h3v1h-3zM16 5h2v1h-2zM19 5h1v1h-1zM22 5h1v1h-1zM24 5h1v1h-1zM26 5h3v1h-3zM30 5h1v1h-1zM2 6h1v1h-1zM4 6h3v1h-3zM8 6h1v1h-1zM11 6h1v1h-1zM13 6h1v1h-1zM16 6h1v1h-1zM18 6h2v1h-2zM21 6h1v1h-1zM24 6h1v1h-1zM26 6h3v1h-3zM30 6h1v1h-1zM2 7h1v1h-1zM8 7h1v1h-1zM11 7h2v1h-2zM14 7h2v1h-2zM17 7h2v1h-2zM21 7h2v1h-2zM24 7h1v1h-1zM30 7h1v1h-1zM2 8h7v1h-7zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM18 8h1v1h-1zM20 8h1v1h-1zM22 8h1v1h-1zM24 8h7v1h-7zM10 9h1v1h-1zM13 9h1v1h-1zM17 9h4v1h-4zM22 9h1v1h-1zM2 10h1v1h-1zM4 10h2v1h-2zM7 10h3v1h-3zM11 10h2v1h-2zM15 10h1v1h-1zM17 10h1v1h-1zM19 10h3v1h-3zM24 10h1v1h-1zM27 10h1v1h-1zM29 10h2v1h-2zM3 11h2v1h-2zM6 11h1v1h-1zM15 11h3v1h-3zM19 11h1v1h-1zM21 11h2v1h-2zM24 11h3v1h-3zM30 11h1v1h-1zM4 12h6v1h-6zM11 12h3v1h-3zM15 12h1v1h-1zM18 12h1v1h-1zM28 12h2v1h-2zM3 13h2v1h-2zM6 13h2v1h-2zM9 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM18 13h1v1h-1zM22 13h1v1h-1zM24 13h3v1h-3zM30 13h1v1h-1zM7 14h2v1h-2zM10 14h1v1h-1zM12 14h3v1h-3zM16 14h2v1h-2zM19 14h1v1h-1zM21 14h1v1h-1zM27 14h2v1h-2zM3 15h5v1h-5zM9 15h2v1h-2zM16 15h1v1h-1zM18 15h2v1h-2zM21 15h2v1h-2zM24 15h1v1h-1zM28 15h3v1h-3zM2 16h2v1h-2zM5 16h7v1h-7zM13 16h3v1h-3zM17 16h2v1h-2zM20 16h4v1h-4zM25 16h1v1h-1zM28 16h3v1h-3zM2 17h3v1h-3zM6 17h2v1h-2zM9 17h4v1h-4zM16 17h1v1h-1zM18 17h1v1h-1zM22 17h2v1h-2zM26 17h1v1h-1zM29 17h1v1h-1zM5 18h4v1h-4zM11 18h2v1h-2zM16 18h2v1h-2zM20 18h4v1h-4zM25 18h3v1h-3zM29 18h1v1h-1zM3 19h1v1h-1zM7 19h1v1h-1zM9 19h1v1h-1zM11 19h2v1h-2zM14 19h1v1h-1zM16 19h1v1h-1zM18 19h2v1h-2zM22 19h1v1h-1zM25 19h1v1h-1zM27 19h3v1h-3zM2 20h1v1h-1zM4 20h1v1h-1zM8 20h1v1h-1zM10 20h1v1h-1zM15 20h3v1h-3zM22 20h1v1h-1zM26 20h1v1h-1zM28 20h1v1h-1zM5 21h3v1h-3zM10 21h2v1h-2zM13 21h1v1h-1zM15 21h3v1h-3zM19 21h3v1h-3zM23 21h1v1h-1zM25 21h2v1h-2zM28 21h1v1h-1zM3 22h3v1h-3zM7 22h4v1h-4zM12 22h1v1h-1zM15 22h3v1h-3zM19 22h1v1h-1zM22 22h7v1h-7zM10 23h3v1h-3zM14 23h1v1h-1zM18 23h3v1h-3zM22 23h1v1h-1zM26 23h5v1h-5zM2 24h7v1h-7zM10 24h1v1h-1zM12 24h1v1h-1zM14 24h1v1h-1zM16 24h1v1h-1zM20 24h3v1h-3zM24 24h1v1h-1zM26 24h2v1h-2zM29 24h1v1h-1zM2 25h1v1h-1zM8 25h1v1h-1zM10 25h2v1h-2zM15 25h4v1h-4zM20 25h1v1h-1zM22 25h1v1h-1zM26 25h2v1h-2zM30 25h1v1h-1zM2 26h1v1h-1zM4 26h3v1h-3zM8 26h1v1h-1zM13 26h2v1h-2zM18 26h2v1h-2zM22 26h5v1h-5zM28 26h2v1h-2zM2 27h1v1h-1zM4 27h3v1h-3zM8 27h1v1h-1zM10 27h4v1h-4zM17 27h2v1h-2zM21 27h1v1h-1zM26 27h2v1h-2zM30 27h1v1h-1zM2 28h1v1h-1zM4 28h3v1h-3zM8 28h1v1h-1zM10 28h1v1h-1zM12 28h1v1h-1zM16 28h1v1h-1zM19 28h1v1h-1zM21 28h1v1h-1zM25 28h1v1h-1zM28 28h1v1h-1zM30 28h1v1h-1zM2 29h1v1h-1zM8 29h1v1h-1zM11 29h1v1h-1zM13 29h1v1h-1zM17 29h1v1h-1zM20 29h1v1h-1zM22 29h1v1h-1zM24 29h4v1h-4zM29 29h1v1h-1zM2 30h7v1h-7zM10 30h2v1h-2zM13 30h1v1h-1zM15 30h1v1h-1zM20 30h3v1h-3zM24 30h1v1h-1zM29 30h1v1h-1z" fill="#0c0c0e"/></svg></div><p class="b-qr-cap" dir="auto">Leia este programa no telemóvel</p><p class="b-url">example.com/armazem/jazz</p></div><div class="b-foot"><p dir="auto">Clube Armazém do Cais</p><p dir="auto">Armazém do Cais, Rua das Gáveas, Porto</p></div></div></section><section class="page page-cover" id="page-1" data-page="1" data-side="right"><div class="art" aria-hidden="true"><svg viewBox="0 0 100 140" preserveAspectRatio="xMidYMid slice"><rect width="100" height="140" fill="#0c0c0e"/><circle cx="92" cy="96" r="62" fill="#16205f"/><circle cx="92" cy="96" r="59.0" fill="none" stroke="#3552d8" stroke-width=".22" opacity=".55"/><circle cx="92" cy="96" r="55.6" fill="none" stroke="#3552d8" stroke-width=".22" opacity=".55"/><circle cx="92" cy="96" r="52.2" fill="none" stroke="#3552d8" stroke-width=".22" opacity=".55"/><circle cx="92" cy="96" r="48.8" fill="none" stroke="#3552d8" stroke-width=".22" opacity=".55"/><circle cx="92" cy="96" r="45.4" fill="none" stroke="#3552d8" stroke-width=".22" opacity=".55"/><circle cx="92" cy="96" r="42.0" fill="none" stroke="#3552d8" stroke-width=".22" opacity=".55"/><circle cx="92" cy="96" r="38.6" fill="none" stroke="#3552d8" stroke-width=".22" opacity=".55"/><circle cx="92" cy="96" r="35.2" fill="none" stroke="#3552d8" stroke-width=".22" opacity=".55"/><circle cx="92" cy="96" r="31.8" fill="none" stroke="#3552d8" stroke-width=".22" opacity=".55"/><circle cx="92" cy="96" r="28.4" fill="none" stroke="#3552d8" stroke-width=".22" opacity=".55"/><circle cx="92" cy="96" r="25.0" fill="none" stroke="#3552d8" stroke-width=".22" opacity=".55"/><circle cx="92" cy="96" r="21.6" fill="none" stroke="#3552d8" stroke-width=".22" opacity=".55"/><path d="M48.6 52.6A62 62 0 0 1 135.4 52.6" fill="none" stroke="#fff" stroke-width=".35" opacity=".2"/><circle cx="92" cy="96" r="16" fill="#f2a007"/><circle cx="92" cy="96" r="15" fill="none" stroke="#0c0c0e" stroke-width=".25" opacity=".6"/><circle cx="92" cy="96" r="1.8" fill="#0c0c0e"/><rect x="0" y="0" width="100" height="3.2" fill="#f2a007"/></svg></div><div class="cover fit">
+<p class="c-kind" dir="auto">Programa</p>
+<h1 class="c-title" dir="auto">Noite de Jazz</h1>
+<p class="c-sub" dir="auto">Quarteto Maré Alta ao vivo</p>
+<div class="c-meta"><p class="c-date" dir="auto">sexta-feira, 23 de abril de 2027 · 21:30 WEST</p><p class="c-venue" dir="auto">Armazém do Cais</p></div>
+<p class="c-org" dir="auto">Clube Armazém do Cais</p>
+</div></section></div></div>
+<div class="spread-wrap"><p>Sheet 1 of 2 · back</p><div class="spread" dir="ltr" data-pages="2,7"><section class="page page-flow" id="page-2" data-page="2" data-side="left"><div class="art" aria-hidden="true"></div><div class="p-inner"><header class="runhead" dir="auto">Noite de Jazz</header><div class="p-main fit"><div class="glance"><h2 class="blk-h">Em resumo</h2><dl><div class="g-row"><dt>Data</dt><dd dir="auto">sexta-feira, 23 de abril de 2027</dd></div><div class="g-row"><dt>Hora</dt><dd dir="auto">21:30 WEST</dd></div><div class="g-row"><dt>Local</dt><dd dir="auto">Armazém do Cais, Rua das Gáveas, Porto</dd></div><div class="g-row"><dt>Apresentado por</dt><dd dir="auto">Clube Armazém do Cais</dd></div><div class="g-row"><dt>Duração</dt><dd dir="auto">1 h 11 min, com um intervalo de 15 min</dd></div><div class="g-row"><dt>Fim por volta das</dt><dd dir="auto">22:41</dd></div></dl></div>
+<nav class="contents" aria-label="Índice"><h2 class="blk-h">Índice</h2><ol><li><a href="#page-3"><span class="c-t" dir="auto">Primeira parte</span><span class="c-lead" aria-hidden="true"></span><span class="c-n">3</span></a></li><li><a href="#page-4"><span class="c-t" dir="auto">Segunda parte</span><span class="c-lead" aria-hidden="true"></span><span class="c-n">4</span></a></li><li><a href="#page-4"><span class="c-t" dir="auto">Intérpretes</span><span class="c-lead" aria-hidden="true"></span><span class="c-n">4</span></a></li><li><a href="#page-5"><span class="c-t" dir="auto">Equipa de produção</span><span class="c-lead" aria-hidden="true"></span><span class="c-n">5</span></a></li><li><a href="#page-5"><span class="c-t" dir="auto">Agradecimentos</span><span class="c-lead" aria-hidden="true"></span><span class="c-n">5</span></a></li></ol></nav>
+<div class="welcome"><h2 class="blk-h">Boas-vindas</h2><div class="prose"><p dir="auto">Boa noite e obrigado por vir. Esta noite tocamos músicas nossas, escritas ao longo do último ano, e uma ou duas surpresas. Peça uma bebida, sente-se perto e oiça.</p></div></div></div></div><div class="folio">2</div></section><section class="page page-notes" id="page-7" data-page="7" data-side="right"><div class="art" aria-hidden="true"></div><div class="p-inner"><header class="runhead" dir="auto">Noite de Jazz</header><div class="p-main"><h2 class="blk-h">Notas</h2><div class="lines"></div></div></div><div class="folio">7</div></section></div></div>
+<div class="spread-wrap"><p>Sheet 2 of 2 · front</p><div class="spread" dir="ltr" data-pages="6,3"><section class="page page-notes" id="page-6" data-page="6" data-side="left"><div class="art" aria-hidden="true"></div><div class="p-inner"><header class="runhead" dir="auto">Noite de Jazz</header><div class="p-main"><h2 class="blk-h">Notas</h2><div class="lines"></div></div></div><div class="folio">6</div></section><section class="page page-flow" id="page-3" data-page="3" data-side="right"><div class="art" aria-hidden="true"></div><div class="p-inner"><header class="runhead" dir="auto">Noite de Jazz</header><div class="p-main fit"><h2 class="sec"><span class="sec-t" dir="auto">Primeira parte</span></h2>
+<article class="entry t-piece" data-type="piece" data-n="1">
+<div class="e-main"><h3 class="e-title" dir="auto">Maré Alta</h3><p class="e-by" dir="auto">Rui Valverde</p><p class="e-perf" dir="auto">Quarteto completo</p></div><div class="e-dur">9 min</div>
+</article>
+<article class="entry t-piece" data-type="piece" data-n="2">
+<div class="e-main"><h3 class="e-title" dir="auto">Rua dos Cónegos</h3><p class="e-by" dir="auto">Inês Cardoso</p><p class="e-perf" dir="auto">Saxofone e piano</p></div><div class="e-dur">7 min</div>
+</article>
+<article class="entry t-piece" data-type="piece" data-n="3">
+<div class="e-main"><h3 class="e-title" dir="auto">Nevoeiro às seis</h3><p class="e-by" dir="auto">Rui Valverde</p><p class="e-perf" dir="auto">Quarteto completo</p><div class="e-note"><p dir="auto">Uma balada escrita numa manhã de nevoeiro, junto ao rio.</p></div></div><div class="e-dur">11 min</div>
+</article>
+<article class="entry t-piece" data-type="piece" data-n="4">
+<div class="e-main"><h3 class="e-title" dir="auto">Pedras do cais</h3><p class="e-by" dir="auto">Tomé Albuquerque</p><p class="e-perf" dir="auto">Contrabaixo e bateria</p></div><div class="e-dur">6 min</div>
+</article>
+<div class="interval"><span class="i-label" dir="auto">Intervalo</span><span class="i-dur">15 min</span></div></div></div><div class="folio">3</div></section></div></div>
+<div class="spread-wrap"><p>Sheet 2 of 2 · back</p><div class="spread" dir="ltr" data-pages="4,5"><section class="page page-flow" id="page-4" data-page="4" data-side="left"><div class="art" aria-hidden="true"></div><div class="p-inner"><header class="runhead" dir="auto">Noite de Jazz</header><div class="p-main fit"><h2 class="sec"><span class="sec-t" dir="auto">Segunda parte</span></h2>
+<article class="entry t-piece" data-type="piece" data-n="5">
+<div class="e-main"><h3 class="e-title" dir="auto">Último eléctrico</h3><p class="e-by" dir="auto">Inês Cardoso</p><p class="e-perf" dir="auto">Quarteto completo</p></div><div class="e-dur">10 min</div>
+</article>
+<article class="entry t-piece" data-type="piece" data-n="6">
+<div class="e-main"><h3 class="e-title" dir="auto">Cinco da manhã</h3><p class="e-by" dir="auto">Rui Valverde</p><p class="e-perf" dir="auto">Piano a solo</p></div><div class="e-dur">5 min</div>
+</article>
+<article class="entry t-piece" data-type="piece" data-n="7">
+<div class="e-main"><h3 class="e-title" dir="auto">Bis: Maré Baixa</h3><p class="e-by" dir="auto">Quarteto Maré Alta</p><p class="e-perf" dir="auto">Com a convidada Carolina Brito, voz</p></div><div class="e-dur">8 min</div>
+</article>
+<section class="group"><h2 class="blk-h g-head" dir="auto">O quarteto</h2><ul class="roll"><li class="p"><span class="p-name" dir="auto">Rui Valverde</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Piano</span><p class="p-bio" dir="auto">Compõe para o quarteto e dá aulas de piano no Porto.</p></li><li class="p"><span class="p-name" dir="auto">Inês Cardoso</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Saxofone tenor</span></li><li class="p"><span class="p-name" dir="auto">Tomé Albuquerque</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Contrabaixo</span></li><li class="p"><span class="p-name" dir="auto">Leonor Pimentel</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Bateria</span></li></ul></section>
+<section class="group"><h2 class="blk-h g-head" dir="auto">Convidada</h2><ul class="roll"><li class="p"><span class="p-name" dir="auto">Carolina Brito</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Voz</span></li></ul></section></div></div><div class="folio">4</div></section><section class="page page-flow" id="page-5" data-page="5" data-side="right"><div class="art" aria-hidden="true"></div><div class="p-inner"><header class="runhead" dir="auto">Noite de Jazz</header><div class="p-main fit"><section class="group group-crew"><h2 class="blk-h g-head" dir="auto">Equipa de produção</h2><ul class="roll"><li class="p"><span class="p-name" dir="auto">Duarte Lopes</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Som</span></li><li class="p"><span class="p-name" dir="auto">Marta Seixas</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Luz</span></li><li class="p"><span class="p-name" dir="auto">Equipa do Armazém</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Bar</span></li></ul></section>
+<div class="thanks"><h2 class="blk-h">Agradecimentos</h2><div class="prose"><p dir="auto">Obrigado a todos os que ajudaram a montar a sala, e a quem trouxe amigos.</p></div></div></div></div><div class="folio">5</div></section></div></div></main></div>
+<script>(function(){function over(p){return[].some.call(p.querySelectorAll('.fit'),function(f){return f.scrollHeight>f.clientHeight+1})}
+function fit(){var bad=0;document.querySelectorAll('.page').forEach(function(p){var s=1;p.style.setProperty('--scale','1');while(over(p)&&s>0.5){s=Math.round((s-0.02)*100)/100;p.style.setProperty('--scale',String(s))}p.setAttribute('data-scale',String(s));if(over(p))bad++});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok')}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="ok" data-format="web">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111a33">
+<title>Spring Concert · Programme</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;display=swap">
+<style>
+
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:4.2rem}
+body{background:#fff}
+.web{background:var(--paper);color:var(--ink);font-family:var(--text);font-size:17px;line-height:1.5;overflow-wrap:anywhere;min-height:100vh}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:10px;top:-60px;background:var(--ink);color:var(--paper);padding:.5rem .8rem;z-index:20}
+.skip:focus{top:10px}
+.w-wrap{max-width:40rem;margin:0 auto;padding:0 1.15rem}
+.art{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.w-hero{position:relative;overflow:hidden}
+.w-hero .w-wrap{position:relative;z-index:1}
+.w-nav{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}
+.w-nav ul{display:flex;gap:.4rem;list-style:none;overflow-x:auto;padding:.6rem 1.15rem;max-width:40rem;margin:0 auto;scrollbar-width:none}
+.w-nav ul::-webkit-scrollbar{display:none}
+.w-nav a{display:block;white-space:nowrap;text-decoration:none;padding:.35rem .8rem;border:1px solid var(--line);border-radius:99px;font-size:.88rem}
+.w-sec{padding:2.2rem 0 .6rem}
+.w-sec>.w-wrap>.blk-h{margin-bottom:1.1rem}
+.glance dl{display:grid;grid-template-columns:auto 1fr;gap:.45rem 1.1rem}
+.g-row{display:contents}
+.glance dt{white-space:nowrap}
+.prose p+p{margin-top:.8em}
+.entry{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:1rem;padding:1rem 0;border-top:1px solid var(--line)}
+.entry.has-time{grid-template-columns:auto minmax(0,1fr) auto}
+.e-main{min-width:0}
+.e-dur,.e-time{white-space:nowrap}
+.e-more{margin-top:.6rem}
+.e-more summary{cursor:pointer;display:inline-block;padding:.2rem 0;font-size:.9rem;list-style:none}
+.e-more summary::-webkit-details-marker{display:none}
+.e-more summary::after{content:" +"}
+.e-more[open] summary::after{content:" \2212"}
+.e-more .e-text,.e-more .e-note{margin-top:.6rem}
+.e-text .stanza+.stanza{margin-top:.8em}
+.e-note p+p{margin-top:.5em}
+.sec{padding:1.6rem 0 .4rem;border-top:1px solid var(--line)}
+.sec-s{display:block}
+.interval{display:flex;justify-content:space-between;gap:1rem;padding:.9rem 0;border-top:1px solid var(--line)}
+.group{margin-bottom:1.8rem}
+.group .blk-h{margin-bottom:.7rem}
+.roll{list-style:none}
+.p{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .6rem;padding:.35rem 0;border-top:1px solid var(--line)}
+.p-name{order:1;font-weight:600}
+.p-lead{display:none}
+.p-role{order:3}
+.p-bio{order:4;flex-basis:100%;margin-top:.1rem;font-size:.94rem}
+.w-sponsors ul{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem 1.4rem}
+.w-foot{margin-top:3rem;padding:2rem 0 3.5rem;border-top:1px solid var(--line);font-size:.92rem}
+.w-foot .w-wrap{display:grid;gap:.8rem}
+.cal{display:inline-block;justify-self:start;padding:.55rem 1rem;border:1px solid currentColor;border-radius:.4rem;text-decoration:none;font-weight:600}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.w-nav,.cal,.skip{display:none}}
+.theme-concert{--paper:#fbfaf6;--ink:#1b2238;--muted:#5d6477;--accent:#8a6a2c;--gold:#b8934a;--navy:#111a33;--ivory:#f6efe0;--line:#d8d1bf;
+  --display:"Cormorant Garamond","Cormorant",Georgia,"Times New Roman",serif;--text:"EB Garamond","Cormorant Garamond",Georgia,"Times New Roman",serif;--base:10.4pt;--cols:2}
+.theme-concert .page-cover,.theme-concert .page-back{background:radial-gradient(ellipse at 50% 0,#1f2c57 0,#111a33 62%,#0b1126 100%);color:var(--ivory)}
+.theme-concert .page-cover::before,.theme-concert .page-back::before{content:"";position:absolute;inset:1.5em;border:1px solid var(--gold);z-index:2;pointer-events:none}
+.theme-concert .page-cover::after,.theme-concert .page-back::after{content:"";position:absolute;inset:2em;border:.5px solid rgba(184,147,74,.55);z-index:2;pointer-events:none}
+.theme-concert .cover{align-items:center;justify-content:center;text-align:center;padding:5em 4.4em 6em;z-index:1}
+.theme-concert .cover::before{content:"";position:absolute;inset:14% 6% 20%;background:radial-gradient(ellipse at 50% 50%,rgba(14,22,45,.92) 0,rgba(14,22,45,.7) 45%,rgba(14,22,45,0) 72%);z-index:-1}
+.theme-concert .c-kind,.theme-concert .c-venue,.theme-concert .c-org{font-variant:all-small-caps;letter-spacing:.34em;text-transform:lowercase}
+.theme-concert .c-kind{color:var(--gold);font-size:1.02em;margin-bottom:2.2em}
+.theme-concert .c-title{font-family:var(--display);font-style:italic;font-weight:500;font-size:3.3em;line-height:1.02;color:var(--ivory);letter-spacing:-.005em;text-wrap:balance}
+.theme-concert .c-title::after{content:"";display:block;width:9em;height:1px;margin:.55em auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.theme-concert .c-sub{font-family:var(--display);font-style:italic;font-size:1.45em;margin-top:.9em;color:#e4d9bf}
+.theme-concert .c-meta{margin-top:3em;display:grid;gap:.35em}
+.theme-concert .c-date{font-variant:all-small-caps;letter-spacing:.24em;text-transform:lowercase;color:var(--ivory);font-size:1.05em}
+.theme-concert .c-venue{color:var(--gold);font-size:.98em}
+.theme-concert .c-org{position:absolute;bottom:4.4em;left:0;right:0;color:#b9b3a1;font-size:.9em}
+.theme-concert .back{align-items:center;justify-content:center;gap:2.4em;text-align:center;padding:4.6em 4em;z-index:1}
+.theme-concert .b-sponsors h2{color:var(--gold);font-variant:all-small-caps;letter-spacing:.34em;text-transform:lowercase;font-size:1em;font-weight:600}
+.theme-concert .b-sponsors ul{list-style:none;margin-top:1em;display:grid;gap:.35em;font-style:italic;font-size:1.05em;color:var(--ivory)}
+.theme-concert .b-qr{display:grid;justify-items:center;gap:.7em}
+.theme-concert .qr{padding:.7em;background:var(--ivory);width:8.6em;height:8.6em}
+.theme-concert .b-qr-cap{font-variant:all-small-caps;letter-spacing:.22em;text-transform:lowercase;color:var(--gold);font-size:.9em}
+.theme-concert .b-url{font-size:.85em;color:#cfc7b2;letter-spacing:.03em}
+.theme-concert .b-foot{display:grid;gap:.25em;font-variant:all-small-caps;letter-spacing:.2em;text-transform:lowercase;font-size:.88em;color:#b9b3a1}
+.theme-concert .runhead{font-variant:all-small-caps;letter-spacing:.26em;text-transform:lowercase;font-size:.84em;color:var(--accent);border-bottom:1px solid var(--line);padding-bottom:.9em}
+.theme-concert .folio{font-style:italic;font-size:.9em;color:var(--muted);font-variant-numeric:oldstyle-nums}
+.theme-concert .blk-h{display:flex;align-items:center;gap:1em;justify-content:center;font-family:var(--display);font-variant:all-small-caps;letter-spacing:.3em;text-transform:lowercase;font-size:1.08em;font-weight:600;color:var(--accent)}
+.theme-concert .blk-h::before,.theme-concert .blk-h::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.theme-concert .blk-h::after{transform:scaleX(-1)}
+.theme-concert .glance dt{font-variant:all-small-caps;letter-spacing:.2em;text-transform:lowercase;color:var(--accent);text-align:end}
+.theme-concert .glance dd{font-size:1.02em}
+.theme-concert .contents a{font-size:1.04em}
+.theme-concert .c-n{font-variant-numeric:oldstyle-nums;font-style:italic}
+.theme-concert .welcome .prose,.theme-concert .thanks .prose{font-size:1.02em;text-align:center;font-style:italic}
+.theme-concert .sec{text-align:center;margin:1.5em 0 1.3em}
+.theme-concert .sec::before{content:"";display:block;width:.5em;height:.5em;margin:0 auto .7em;background:var(--gold);transform:rotate(45deg)}
+.theme-concert .sec-t{font-family:var(--display);font-style:italic;font-size:1.9em;font-weight:500;line-height:1.1;color:var(--ink)}
+.theme-concert .sec-s{font-variant:all-small-caps;letter-spacing:.24em;text-transform:lowercase;color:var(--accent);margin-top:.5em;font-size:.95em}
+.theme-concert .entry{grid-template-columns:minmax(0,1fr);text-align:center;margin-bottom:1.5em}
+.theme-concert .e-main{display:flex;flex-direction:column;align-items:center}
+.theme-concert .e-kind{order:-3;font-variant:all-small-caps;letter-spacing:.3em;text-transform:lowercase;color:var(--accent);font-size:.88em;margin-bottom:.15em}
+.theme-concert .e-time{color:var(--accent);font-variant:all-small-caps;letter-spacing:.2em;text-transform:lowercase;margin-bottom:.15em}
+.theme-concert .e-by{order:-2;font-variant:all-small-caps;letter-spacing:.24em;text-transform:lowercase;color:var(--accent);font-size:.98em}
+.theme-concert .e-title{font-family:var(--display);font-style:italic;font-weight:500;font-size:1.62em;line-height:1.1;color:var(--ink);text-wrap:balance}
+.theme-concert .e-sub{font-style:italic;color:var(--muted);margin-top:.15em}
+.theme-concert .e-perf{font-style:italic;color:var(--muted);margin-top:.3em;font-size:.97em}
+.theme-concert .e-dur{font-size:.88em;color:var(--muted);font-style:italic;margin-top:.25em}
+.theme-concert .e-note{text-align:center;font-size:.95em;max-width:27em;margin-inline:auto;hyphens:auto;color:#2a3047;margin-top:.7em}
+.theme-concert .e-text{text-align:left;font-style:italic;font-size:.97em;display:inline-block;align-self:center;color:#2a3047}
+.theme-concert .interval{margin:1.6em 0 1.7em;color:var(--accent);font-variant:all-small-caps;letter-spacing:.3em;text-transform:lowercase;font-size:1.02em}
+.theme-concert .interval::before,.theme-concert .interval::after{content:"";flex:1;height:1px;background:var(--gold)}
+.theme-concert .interval .i-dur{font-style:italic;text-transform:none;letter-spacing:.04em;font-variant:normal;color:var(--muted)}
+.theme-concert .p-lead{display:block;border-bottom:1px dotted #aaa38e}
+.theme-concert .p-name{font-size:1.02em}
+.theme-concert .p-role{font-style:italic;color:var(--muted);font-size:.95em}
+.theme-concert .p-bio{font-style:italic;font-size:.9em;color:#3b4258}
+.theme-concert .group-crew .roll{columns:1}
+.theme-concert .group-crew .p-role{order:1;font-style:normal;font-variant:all-small-caps;letter-spacing:.14em;text-transform:lowercase;color:var(--accent)}
+.theme-concert .group-crew .p-name{order:3}
+.theme-concert .lines{color:var(--ink)}
+.theme-concert .cover-sheet{display:block;text-align:center;border-bottom:1px solid var(--gold);padding-bottom:1.3em;margin-bottom:1.6em;box-shadow:0 3px 0 -2px var(--paper),0 4px 0 -2px var(--gold)}
+.theme-concert .cover-sheet .c-kind{color:var(--accent);margin-bottom:.8em}
+.theme-concert .cover-sheet .c-title{color:var(--ink);font-size:3.1em}
+.theme-concert .cover-sheet .c-title::after{display:none}
+.theme-concert .cover-sheet .c-sub{color:var(--muted)}
+.theme-concert .cover-sheet .c-meta{margin-top:1.1em;display:flex;gap:1.4em;justify-content:center;flex-wrap:wrap}
+.theme-concert .cover-sheet .c-date{color:var(--ink)}
+.theme-concert .cover-sheet .c-venue{color:var(--accent)}
+.theme-concert .cover-sheet .c-org{position:static;color:var(--muted);margin-top:.7em}
+.theme-concert .page-sheet{--base:8.8pt}
+.theme-concert .page-sheet .b-sponsors h2{color:var(--accent)}
+.theme-concert .page-sheet .b-sponsors ul{list-style:none;display:flex;flex-wrap:wrap;gap:.2em 1.2em;margin-top:.6em;font-style:italic;color:var(--ink)}
+.theme-concert .page-sheet .sec{margin:.9em 0 .8em}
+.theme-concert .page-sheet .sec::before{display:none}
+.theme-concert .page-sheet .sec-t{font-size:1.45em}
+.theme-concert .page-sheet .e-title{font-size:1.28em}
+.theme-concert .page-sheet .entry{margin-bottom:.9em}
+.theme-concert .page-sheet .roll{margin-top:.45em}
+.theme-concert .page-sheet .group{margin-bottom:.9em}
+.theme-concert .page-sheet .p{padding:0}
+.theme-concert .page-sheet .thanks .prose{font-size:.95em}
+.theme-concert .cover-sheet .c-title{font-size:2.5em}
+.theme-concert .s-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:1.4em;border-top:1px solid var(--line);padding-top:.9em;margin-top:.8em;font-style:italic;color:var(--muted)}
+.theme-concert .s-foot .qr{width:5.2em;height:5.2em;padding:0;background:none}
+.theme-concert .s-foot .b-qr{text-align:start}
+.theme-concert .s-foot .b-qr-cap{color:var(--accent)}
+.theme-concert .s-foot .b-url{color:var(--muted);display:block}
+.theme-concert .w-hero{background:radial-gradient(ellipse at 50% 0,#1f2c57 0,#111a33 70%);color:var(--ivory);text-align:center;padding:4rem 0 3.4rem}
+.theme-concert .w-hero .web-cover{background:radial-gradient(ellipse at 50% 55%,rgba(14,22,45,.88) 0,rgba(14,22,45,.55) 50%,rgba(14,22,45,0) 75%)}
+.theme-concert .web-cover{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}
+.theme-concert .w-hero .c-date{letter-spacing:.14em;font-size:.95rem}
+.theme-concert .w-hero .c-kind{color:var(--gold);font-size:1rem;margin-bottom:1.6rem}
+.theme-concert .w-hero .c-title{font-size:clamp(2.5rem,12vw,3.6rem)}
+.theme-concert .w-hero .c-meta{margin-top:2rem}
+.theme-concert .w-hero .c-run{margin-top:1.6rem;font-style:italic;color:#cfc7b2;font-size:.95rem}
+.theme-concert .w-nav a{border-color:var(--line);color:var(--accent);font-variant:all-small-caps;letter-spacing:.14em;text-transform:lowercase;font-size:1rem}
+.theme-concert .w-sec .blk-h{font-size:1.15rem}
+.theme-concert.web .e-title{font-size:1.5rem}
+.theme-concert .w-foot{text-align:center}
+.theme-concert .w-foot .cal{justify-self:center;color:var(--accent);font-variant:all-small-caps;letter-spacing:.2em;text-transform:lowercase}
+</style>
+</head>
+<body>
+<div class="doc theme-concert web">
+<a class="skip" href="#main">Skip to the programme</a>
+<header class="w-hero"><div class="art" aria-hidden="true"><svg viewBox="0 0 100 140" preserveAspectRatio="xMidYMax slice" fill="none" stroke="#b8934a" stroke-width=".14"><g opacity=".34"><line x1="50" y1="140" x2="-138.96" y2="120.14"/><line x1="50" y1="140" x2="-136.51" y2="103.75"/><line x1="50" y1="140" x2="-132.64" y2="87.63"/><line x1="50" y1="140" x2="-127.38" y2="71.91"/><line x1="50" y1="140" x2="-120.77" y2="56.71"/><line x1="50" y1="140" x2="-112.86" y2="42.14"/><line x1="50" y1="140" x2="-103.71" y2="28.32"/><line x1="50" y1="140" x2="-93.39" y2="15.35"/><line x1="50" y1="140" x2="-81.99" y2="3.33"/><line x1="50" y1="140" x2="-69.57" y2="-7.66"/><line x1="50" y1="140" x2="-56.25" y2="-17.52"/><line x1="50" y1="140" x2="-42.11" y2="-26.18"/><line x1="50" y1="140" x2="-27.28" y2="-33.57"/><line x1="50" y1="140" x2="-11.86" y2="-39.65"/><line x1="50" y1="140" x2="4.03" y2="-44.36"/><line x1="50" y1="140" x2="20.28" y2="-47.66"/><line x1="50" y1="140" x2="36.75" y2="-49.54"/><line x1="50" y1="140" x2="53.32" y2="-49.97"/><line x1="50" y1="140" x2="69.86" y2="-48.96"/><line x1="50" y1="140" x2="86.25" y2="-46.51"/><line x1="50" y1="140" x2="102.37" y2="-42.64"/><line x1="50" y1="140" x2="118.09" y2="-37.38"/><line x1="50" y1="140" x2="133.29" y2="-30.77"/><line x1="50" y1="140" x2="147.86" y2="-22.86"/><line x1="50" y1="140" x2="161.68" y2="-13.71"/><line x1="50" y1="140" x2="174.65" y2="-3.39"/><line x1="50" y1="140" x2="186.67" y2="8.01"/><line x1="50" y1="140" x2="197.66" y2="20.43"/><line x1="50" y1="140" x2="207.52" y2="33.75"/><line x1="50" y1="140" x2="216.18" y2="47.89"/><line x1="50" y1="140" x2="223.57" y2="62.72"/><line x1="50" y1="140" x2="229.65" y2="78.14"/><line x1="50" y1="140" x2="234.36" y2="94.03"/><line x1="50" y1="140" x2="237.66" y2="110.28"/></g><g opacity=".6" stroke-width=".2"><circle cx="50" cy="140" r="16"/><circle cx="50" cy="140" r="30"/><circle cx="50" cy="140" r="44"/><circle cx="50" cy="140" r="58"/></g></svg></div><div class="w-wrap"><div class="web-cover">
+<p class="c-kind" dir="auto">Programme</p>
+<h1 class="c-title" dir="auto">Spring Concert</h1>
+<p class="c-sub" dir="auto">Mozart, Grieg and Dvořák</p>
+<div class="c-meta"><p class="c-date" dir="auto">Friday, 12 March 2027 · 19:30 GMT</p><p class="c-venue" dir="auto">St Brannock&#39;s Hall</p></div>
+<p class="c-run" dir="auto">Running time: 1 h 42 min, including one 20 min interval</p>
+</div></div></header>
+<nav class="w-nav" aria-label="Sections"><ul><li><a href="#glance">At a glance</a></li><li><a href="#welcome">Welcome</a></li><li><a href="#order">Running order</a></li><li><a href="#people">Conductor and soloist</a></li><li><a href="#people2">First violins</a></li><li><a href="#people3">Second violins</a></li><li><a href="#people4">Violas</a></li><li><a href="#people5">Cellos and double bass</a></li><li><a href="#people6">Winds and horns</a></li><li><a href="#crew">Production team</a></li><li><a href="#thanks">With thanks</a></li><li><a href="#supporters">Supporters</a></li></ul></nav>
+<main id="main">
+<section class="w-sec" id="glance" aria-labelledby="glance-h"><div class="w-wrap"><div class="glance"><h2 class="blk-h" id="glance-h">At a glance</h2><dl><div class="g-row"><dt>Date</dt><dd dir="auto">Friday, 12 March 2027</dd></div><div class="g-row"><dt>Time</dt><dd dir="auto">19:30 GMT</dd></div><div class="g-row"><dt>Venue</dt><dd dir="auto">St Brannock&#39;s Hall, Marlow Quay</dd></div><div class="g-row"><dt>Presented by</dt><dd dir="auto">Harbourside Chamber Orchestra</dd></div><div class="g-row"><dt>Running time</dt><dd dir="auto">1 h 42 min, including one 20 min interval</dd></div><div class="g-row"><dt>Ends about</dt><dd dir="auto">21:12</dd></div></dl></div></div></section>
+<section class="w-sec" id="welcome" aria-labelledby="welcome-h"><div class="w-wrap"><div class="welcome"><h2 class="blk-h" id="welcome-h">Welcome</h2><div class="prose"><p dir="auto">Good evening, and thank you for coming. Tonight we play three works that we love, and that we have rehearsed together since January.</p><p dir="auto">The orchestra is made up of volunteers from across the town. Our soloist, Tomasz Verhaegen, joins us for the Mozart. We hope you enjoy the evening.</p></div></div></div></section>
+<section class="w-sec" id="order" aria-labelledby="order-h"><div class="w-wrap"><h2 class="blk-h" id="order-h">Running order</h2><div class="w-order"><h2 class="sec"><span class="sec-t" dir="auto">Part One</span></h2>
+<article class="entry t-piece" data-type="piece" data-n="1">
+<div class="e-main"><h3 class="e-title" dir="auto">Overture to The Marriage of Figaro, K. 492</h3><p class="e-by" dir="auto">Wolfgang Amadeus Mozart</p><p class="e-perf" dir="auto">Harbourside Chamber Orchestra, conducted by Imogen Hale</p></div><div class="e-dur">4 min</div>
+</article>
+<article class="entry t-piece" data-type="piece" data-n="2">
+<div class="e-main"><h3 class="e-title" dir="auto">Clarinet Concerto in A major, K. 622</h3><p class="e-by" dir="auto">Wolfgang Amadeus Mozart</p><p class="e-perf" dir="auto">Tomasz Verhaegen, clarinet</p><details class="e-more"><summary>Words</summary><div class="e-note"><p dir="auto">Mozart wrote this concerto in 1791, the last year of his life, for the clarinettist Anton Stadler. It was one of his final completed works.</p></div><div class="e-text"><p class="stanza" dir="auto">I. Allegro<br>II. Adagio<br>III. Rondo: Allegro</p></div></details></div><div class="e-dur">28 min</div>
+</article>
+<div class="interval"><span class="i-label" dir="auto">Interval</span><span class="i-dur">20 min</span></div>
+<h2 class="sec"><span class="sec-t" dir="auto">Part Two</span></h2>
+<article class="entry t-piece" data-type="piece" data-n="3">
+<div class="e-main"><h3 class="e-title" dir="auto">Holberg Suite, Op. 40</h3><p class="e-by" dir="auto">Edvard Grieg</p><p class="e-perf" dir="auto">Strings of the Harbourside Chamber Orchestra</p><details class="e-more"><summary>Words</summary><div class="e-text"><p class="stanza" dir="auto">Praeludium<br>Sarabande<br>Gavotte<br>Air<br>Rigaudon</p></div></details></div><div class="e-dur">20 min</div>
+</article>
+<article class="entry t-piece" data-type="piece" data-n="4">
+<div class="e-main"><h3 class="e-title" dir="auto">Serenade for Strings in E major, Op. 22</h3><p class="e-by" dir="auto">Antonín Dvořák</p><p class="e-perf" dir="auto">Harbourside Chamber Orchestra, conducted by Imogen Hale</p><details class="e-more"><summary>Words</summary><div class="e-note"><p dir="auto">Dvořák wrote this serenade in the spring of 1875. It is warm, lyrical and built from long, singing lines.</p></div><div class="e-text"><p class="stanza" dir="auto">I. Moderato<br>II. Tempo di valse<br>III. Scherzo: Vivace<br>IV. Larghetto<br>V. Finale: Allegro vivace</p></div></details></div><div class="e-dur">30 min</div>
+</article></div></div></section>
+<section class="w-sec" id="people" aria-labelledby="people-h"><div class="w-wrap"><section class="group"><h2 class="blk-h g-head" dir="auto">Conductor and soloist</h2><ul class="roll"><li class="p"><span class="p-name" dir="auto">Imogen Hale</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Music Director</span><p class="p-bio" dir="auto">Imogen has led the orchestra since 2019. She also teaches violin at a local secondary school.</p></li><li class="p"><span class="p-name" dir="auto">Tomasz Verhaegen</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Clarinet</span><p class="p-bio" dir="auto">Tomasz plays with several chamber groups and teaches clarinet in the town. This is his third concert with the orchestra.</p></li></ul></section></div></section>
+<section class="w-sec" id="people2" aria-labelledby="people2-h"><div class="w-wrap"><section class="group"><h2 class="blk-h g-head" dir="auto">First violins</h2><ul class="roll"><li class="p"><span class="p-name" dir="auto">Elena Marsh</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Leader</span></li><li class="p"><span class="p-name" dir="auto">Dev Anand Rao</span><span class="p-lead" aria-hidden="true"></span></li><li class="p"><span class="p-name" dir="auto">Sofia Lindqvist</span><span class="p-lead" aria-hidden="true"></span></li><li class="p"><span class="p-name" dir="auto">Callum Ferris</span><span class="p-lead" aria-hidden="true"></span></li><li class="p"><span class="p-name" dir="auto">Mei-Ling Zhou</span><span class="p-lead" aria-hidden="true"></span></li></ul></section></div></section>
+<section class="w-sec" id="people3" aria-labelledby="people3-h"><div class="w-wrap"><section class="group"><h2 class="blk-h g-head" dir="auto">Second violins</h2><ul class="roll"><li class="p"><span class="p-name" dir="auto">Hannah Okafor</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Principal</span></li><li class="p"><span class="p-name" dir="auto">Peter Dunmore</span><span class="p-lead" aria-hidden="true"></span></li><li class="p"><span class="p-name" dir="auto">Aisha Rahman</span><span class="p-lead" aria-hidden="true"></span></li><li class="p"><span class="p-name" dir="auto">Jonas Weber</span><span class="p-lead" aria-hidden="true"></span></li></ul></section></div></section>
+<section class="w-sec" id="people4" aria-labelledby="people4-h"><div class="w-wrap"><section class="group"><h2 class="blk-h g-head" dir="auto">Violas</h2><ul class="roll"><li class="p"><span class="p-name" dir="auto">Rosalind Teague</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Principal</span></li><li class="p"><span class="p-name" dir="auto">Miguel Carvalho</span><span class="p-lead" aria-hidden="true"></span></li><li class="p"><span class="p-name" dir="auto">Beatrix Holm</span><span class="p-lead" aria-hidden="true"></span></li></ul></section></div></section>
+<section class="w-sec" id="people5" aria-labelledby="people5-h"><div class="w-wrap"><section class="group"><h2 class="blk-h g-head" dir="auto">Cellos and double bass</h2><ul class="roll"><li class="p"><span class="p-name" dir="auto">Oluwaseun Bright</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Principal cello</span></li><li class="p"><span class="p-name" dir="auto">Katarina Novak</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Cello</span></li><li class="p"><span class="p-name" dir="auto">Edmund Pryce</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Cello</span></li><li class="p"><span class="p-name" dir="auto">Linnea Åberg</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Double bass</span></li></ul></section></div></section>
+<section class="w-sec" id="people6" aria-labelledby="people6-h"><div class="w-wrap"><section class="group"><h2 class="blk-h g-head" dir="auto">Winds and horns</h2><ul class="roll"><li class="p"><span class="p-name" dir="auto">Farid Haddad</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Oboe</span></li><li class="p"><span class="p-name" dir="auto">Clara Beaumont</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Oboe</span></li><li class="p"><span class="p-name" dir="auto">Walter Osei</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Horn</span></li><li class="p"><span class="p-name" dir="auto">Ingrid Solberg</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Horn</span></li></ul></section></div></section>
+<section class="w-sec" id="crew" aria-labelledby="crew-h"><div class="w-wrap"><section class="group group-crew"><h2 class="blk-h g-head" dir="auto">Production team</h2><ul class="roll"><li class="p"><span class="p-name" dir="auto">Priya Nandakumar</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Concert manager</span></li><li class="p"><span class="p-name" dir="auto">Gareth Lloyd</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Stage manager</span></li><li class="p"><span class="p-name" dir="auto">Marlow Quay Friends of Music</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Front of house</span></li><li class="p"><span class="p-name" dir="auto">Tess Armitage</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Programme design</span></li></ul></section></div></section>
+<section class="w-sec" id="thanks" aria-labelledby="thanks-h"><div class="w-wrap"><div class="thanks"><h2 class="blk-h" id="thanks-h">With thanks</h2><div class="prose"><p dir="auto">The orchestra thanks the volunteers who set out the hall, the church wardens of St Brannock&#39;s, and everyone who came to rehearsals with tea and patience.</p></div></div></div></section>
+<section class="w-sec" id="supporters" aria-labelledby="supporters-h"><div class="w-wrap"><div class="w-sponsors"><h2 class="blk-h" id="supporters-h">Supporters</h2><ul><li dir="auto">The Whitlow Trust</li><li dir="auto">Gannet Lane Printers</li><li dir="auto">Marlow Quay Business Group</li></ul></div></div></section>
+</main>
+<footer class="w-foot"><div class="w-wrap"><a class="cal" href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2Fprogram-md%2F%2FEN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3A2027-03-12-19%3A30%40program-md.invalid%0D%0ADTSTAMP%3A20260101T000000Z%0D%0ADTSTART%3BTZID%3DEurope%2FLondon%3A20270312T193000%0D%0ADTEND%3BTZID%3DEurope%2FLondon%3A20270312T211200%0D%0ASUMMARY%3ASpring%20Concert%0D%0ALOCATION%3ASt%20Brannock&#39;s%20Hall%5C%2C%20Marlow%20Quay%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A" download="programme.ics">Add to calendar</a><p dir="auto">Harbourside Chamber Orchestra</p><p dir="auto">St Brannock&#39;s Hall, Marlow Quay</p></div></footer>
+</div>
+
+</body>
+</html>

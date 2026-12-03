@@ -1,0 +1,57 @@
+{
+  "$schema": "../schema/program-md.schema.json",
+  "kind": "play",
+  "theme": "playbill",
+  "paper": "a4",
+  "lang": "en",
+  "event": {
+    "title": "The Clockmaker's Garden",
+    "subtitle": "A play in two acts by Year 6",
+    "organiser": "Millbrook Junior School Drama Club",
+    "date": "2027-06-18",
+    "time": "18:00",
+    "timezone": "Europe/London",
+    "venue": "Millbrook School Hall",
+    "webUrl": "https://example.com/millbrook/clockmaker"
+  },
+  "welcome": "Welcome to our summer play. Year 6 wrote it together in the spring term, one scene at a time, and then argued happily about every line.\n\nThe cast has rehearsed after school since April. Please clap loudly, especially for the stage crew.",
+  "items": [
+    { "type": "section", "title": "Act One", "subtitle": "A town where every clock has stopped" },
+    { "type": "scene", "title": "The silent square", "subtitle": "Morning, the market square", "minutes": 8 },
+    { "type": "scene", "title": "The clockmaker's shop", "subtitle": "Midday, inside the shop", "minutes": 10 },
+    { "type": "scene", "title": "The locked gate", "subtitle": "Afternoon, the garden wall", "minutes": 7 },
+    { "type": "interval", "minutes": 15 },
+    { "type": "section", "title": "Act Two", "subtitle": "The garden at night" },
+    { "type": "scene", "title": "Gears in the grass", "subtitle": "Evening, the garden", "minutes": 9 },
+    { "type": "scene", "title": "The council meets", "subtitle": "Night, the town hall", "minutes": 8 },
+    { "type": "scene", "title": "Sunrise", "subtitle": "Dawn, the market square", "minutes": 6 }
+  ],
+  "people": [
+    {
+      "heading": "Cast, in order of appearance",
+      "members": [
+        { "name": "Maya Thornton", "role": "Pip, the apprentice", "bio": "Maya loves climbing frames and her cat, Biscuit." },
+        { "name": "Oscar Adeyemi", "role": "Mr Tock, the clockmaker" },
+        { "name": "Lena Brandt", "role": "The Mayor" },
+        { "name": "Ravi Menon", "role": "Town crier" },
+        { "name": "Isla Fairbairn", "role": "Gardener" },
+        { "name": "Theo Marchetti", "role": "Narrator" },
+        { "name": "Amara Diallo", "role": "Mrs Tick" },
+        { "name": "Jack Whitcombe", "role": "Councillor One" },
+        { "name": "Sana Qureshi", "role": "Councillor Two" },
+        { "name": "Freddie Lund", "role": "The Fox" }
+      ]
+    }
+  ],
+  "crew": [
+    { "role": "Director", "name": "Ms Eleanor Prosser" },
+    { "role": "Assistant director", "name": "Mr Daniel Okoye" },
+    { "role": "Stage manager", "name": "Hattie Nguyen" },
+    { "role": "Lighting", "name": "Year 5 Tech Club" },
+    { "role": "Sound", "name": "Kofi Mensah" },
+    { "role": "Costumes", "name": "Parents' sewing group" },
+    { "role": "Scenery", "name": "Class 6B" }
+  ],
+  "acknowledgements": "Thank you to Mr Abbott for building the clock tower, and to the kitchen team for the interval biscuits.",
+  "sponsors": ["Millbrook Parents' Association", "Hartley Lane Garden Centre"]
+}

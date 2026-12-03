@@ -1,0 +1,23 @@
+{
+  "$schema": "../schema/program-md.schema.json",
+  "kind": "concert",
+  "theme": "recital",
+  "paper": "a4",
+  "lang": "en",
+  "event": {
+    "title": "Seed Swap Sunday",
+    "subtitle": "Bring seeds, take seeds, sing a little",
+    "organiser": "Fernhill Allotments",
+    "date": "2027-03-14",
+    "time": "10:00",
+    "venue": "Fernhill Allotments, Plot 14"
+  },
+  "items": [
+    { "type": "moment", "title": "The seed tables open", "subtitle": "Label each envelope with the plant and the year", "minutes": 30 },
+    { "type": "speech", "title": "Saving beans", "performers": "Isla Fairbairn", "minutes": 15 },
+    { "title": "The Allotment Singers", "by": "Traditional songs of the garden", "performers": "The Allotment Singers", "minutes": 10 },
+    { "type": "moment", "title": "Tea and swapping", "minutes": 45 }
+  ],
+  "people": [{ "heading": "Taking part", "members": [{ "name": "Isla Fairbairn", "role": "Talk" }, { "name": "The Allotment Singers", "role": "Music" }] }],
+  "acknowledgements": "Thank you to everyone who saved seeds last summer."
+}

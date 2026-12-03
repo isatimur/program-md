@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="pending" data-pages="8" data-sheets="2" data-format="pages">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Margaret Ellen Hartley · Order of service</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;1,300;1,400&amp;family=Jost:wght@400&amp;display=swap">
+<style>
+@page{size:148.5mm 210mm;margin:0}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#cdcec9;color:#111;font:15px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+.stage{display:flex;flex-direction:column;align-items:center;gap:30px;padding:28px 16px 64px}
+.stage.reading{flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:26px}
+.guide{max-width:46em;text-align:center;color:#33352f;font-size:14px;line-height:1.5}
+.guide b{font-weight:600}
+.spread-wrap{display:flex;flex-direction:column;align-items:center;gap:8px}
+.spread-wrap>p{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4b4d46}
+.spread{display:flex;flex:none;width:var(--sw);height:var(--ph);box-shadow:0 1px 2px rgba(0,0,0,.12),0 18px 42px rgba(0,0,0,.2)}
+.page{position:relative;flex:none;width:var(--pw);height:var(--ph);overflow:hidden;font-size:calc(var(--k) * var(--scale,1) * var(--base,9.5pt));line-height:1.4;
+  background:var(--paper);color:var(--ink);font-family:var(--text);overflow-wrap:anywhere;font-kerning:normal;font-variant-numeric:lining-nums}
+.stage.reading .page,.stage.single .page{box-shadow:0 1px 2px rgba(0,0,0,.12),0 18px 42px rgba(0,0,0,.2)}
+.page-sheet{width:var(--pw);height:var(--ph);font-size:calc(var(--k) * var(--scale,1) * var(--base,8.4pt))}
+.art{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.p-inner{position:absolute;inset:0;display:flex;flex-direction:column;padding:var(--pt,3.4em) var(--pout,3.8em) var(--pb,4.2em) var(--pin,4.6em)}
+.page[data-side=left] .p-inner{padding-left:var(--pout,3.8em);padding-right:var(--pin,4.6em)}
+.runhead{flex:none;margin-bottom:1.8em;text-align:center}
+.p-main{flex:1 1 auto;min-height:0;overflow:hidden}
+.folio{position:absolute;bottom:1.9em;font-variant-numeric:lining-nums}
+.page[data-side=right] .folio{right:var(--pout,3.8em)}
+.page[data-side=left] .folio{left:var(--pout,3.8em)}
+.cover,.back{position:absolute;inset:0;display:flex;flex-direction:column;overflow:hidden}
+.blk-h{font-size:1em}
+.prose p+p{margin-top:.7em}
+.glance{margin-bottom:1.8em}
+.glance dl{display:grid;grid-template-columns:auto 1fr;gap:.55em 1.2em;margin-top:1em}
+.g-row{display:contents}
+.glance dt{white-space:nowrap}
+.welcome,.thanks,.contents{margin-bottom:1.8em}
+.welcome .prose,.thanks .prose{margin-top:.9em}
+.contents ol{list-style:none;margin-top:1em}
+.contents a{display:flex;align-items:baseline;gap:.6em;color:inherit;text-decoration:none;padding:.28em 0}
+.c-lead{flex:1;min-width:1em;border-bottom:1px dotted currentColor;opacity:.4;transform:translateY(-.25em)}
+.sec{display:block;margin:0 0 1.1em}
+.sec-s{display:block}
+.entry{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:1.1em;margin-bottom:1.15em;break-inside:avoid}
+.entry.has-time{grid-template-columns:auto minmax(0,1fr) auto}
+.e-main{min-width:0}
+.e-dur,.e-time{white-space:nowrap}
+.e-text{margin-top:.55em}
+.e-text .stanza+.stanza{margin-top:.6em}
+.e-note{margin-top:.45em}
+.e-note p+p{margin-top:.5em}
+.interval{display:flex;align-items:center;justify-content:space-between;gap:1em;margin:0 0 1.15em}
+.group{margin-bottom:1.5em}
+.g-head small{font-weight:400;opacity:.65;margin-inline-start:.6em}
+.roll{list-style:none;margin-top:.8em}
+.group .roll{columns:var(--cols,1);column-gap:2.2em}
+.p{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .55em;break-inside:avoid;padding:.1em 0}
+.p-name{order:1}
+.p-lead{order:2;display:none;flex:1 1 1em;min-width:1em;align-self:end;margin-bottom:.35em}
+.p-role{order:3}
+.p-bio{order:4;flex-basis:100%;margin-top:.15em}
+.qr{width:7.2em;height:7.2em}
+.qr-svg{display:block;width:100%;height:100%}
+.lines{margin-top:1.2em;height:calc(100% - 3em);background-image:linear-gradient(to bottom,transparent calc(100% - 1px),currentColor 0);background-size:100% 2.1em;opacity:.22}
+.s-inner{position:absolute;inset:0;display:flex;flex-direction:column;padding:var(--spt,3.2em) var(--spx,3.4em)}
+.s-cols{flex:1 1 auto;min-height:0;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:0 2.6em;align-content:start}
+.s-order,.s-side{min-width:0}
+.s-foot{flex:none}
+.s-foot .b-qr{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;column-gap:.9em;align-items:center;justify-items:start}
+.s-foot .qr{grid-row:1/3}
+.s-foot .b-url{word-break:break-all}
+.s-run{max-width:55%}
+.page-sheet .entry{margin-bottom:.8em}
+.page-sheet .group{margin-bottom:1.1em}
+.page-sheet .group .roll{columns:1}
+.preview{display:flex;flex-direction:column;align-items:center;gap:14px}
+.preview-pair{display:flex;gap:16px;align-items:flex-start}
+.preview figcaption{font:600 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#55584f;font-weight:400}
+@media screen and (max-width:900px){.stage{padding-left:6px;padding-right:6px}}
+@media print{
+  html,body{background:none;width:auto;height:auto}
+  .stage,.stage.reading,.stage.single{display:block;padding:0;gap:0}
+  .guide,.spread-wrap>p,.preview figcaption{display:none}
+  .spread-wrap{display:block}
+  .spread,.stage.reading .page,.stage.single .page{box-shadow:none}
+  .spread-wrap,.stage.reading .page,.stage.single .page{break-after:page;break-inside:avoid}
+  .spread-wrap:last-child,.stage.reading .page:last-child,.stage.single .page:last-child{break-after:auto}
+}
+.theme-memorial{--paper:#fafaf8;--ink:#2a3135;--muted:#68757a;--accent:#5f7c76;--line:#d9dfdc;
+  --display:"Spectral","Georgia",serif;--label:"Jost","Helvetica Neue",Arial,sans-serif;--text:"Spectral","Georgia",serif;--base:10.2pt;--cols:1}
+.theme-memorial .page-cover,.theme-memorial .page-back{background:#f4f6f4;color:var(--ink)}
+.theme-memorial .cover{align-items:center;justify-content:flex-start;text-align:center;padding:9em 5em 0;z-index:1}
+.theme-memorial .c-kind{font-family:var(--label);font-weight:400;letter-spacing:.42em;text-transform:uppercase;font-size:.78em;color:var(--accent)}
+.theme-memorial .c-title{margin-top:2.4em;font-family:var(--display);font-weight:300;font-size:3em;line-height:1.12;color:var(--ink);text-wrap:balance}
+.theme-memorial .c-title::after{content:"";display:block;width:2.4em;height:1px;background:var(--accent);margin:1.1em auto 0}
+.theme-memorial .c-sub{margin-top:1em;font-style:italic;font-weight:300;font-size:1.35em;color:#46525a}
+.theme-memorial .c-meta{position:absolute;left:0;right:0;bottom:7.6em;display:grid;gap:.25em;font-family:var(--label);font-weight:400;letter-spacing:.2em;text-transform:uppercase;font-size:.78em;color:#3d4a50}
+.theme-memorial .c-venue{color:var(--accent)}
+.theme-memorial .c-org{position:absolute;left:0;right:0;bottom:2.6em;font-style:italic;font-size:.9em;color:#51615f}
+.theme-memorial .back{align-items:center;justify-content:flex-start;gap:2em;text-align:center;padding:6em 5em 3em;z-index:1}
+.theme-memorial .b-sponsors h2,.theme-memorial .b-qr-cap{font-family:var(--label);font-weight:400;letter-spacing:.32em;text-transform:uppercase;font-size:.72em;color:var(--accent)}
+.theme-memorial .b-sponsors ul{list-style:none;margin-top:.8em;display:grid;gap:.3em;font-style:italic}
+.theme-memorial .b-qr{display:grid;justify-items:center;gap:.6em}
+.theme-memorial .qr{width:7.4em;height:7.4em;padding:.4em;background:#fff}
+.theme-memorial .b-url{font-size:.82em;color:var(--muted)}
+.theme-memorial .b-foot{position:absolute;left:0;right:0;bottom:2.6em;font-style:italic;font-size:.88em;color:#51615f;display:grid;gap:.15em}
+.theme-memorial .runhead{font-family:var(--label);font-weight:400;letter-spacing:.32em;text-transform:uppercase;font-size:.66em;color:var(--muted)}
+.theme-memorial .page[data-side] .folio{left:0;right:0;text-align:center;font-style:italic;color:var(--muted);font-size:.85em;bottom:1.8em}
+.theme-memorial .blk-h{text-align:center;font-family:var(--label);font-weight:400;letter-spacing:.34em;text-transform:uppercase;font-size:.78em;color:var(--accent)}
+.theme-memorial .blk-h::after{content:"";display:block;width:.35em;height:.35em;border-radius:50%;background:var(--accent);margin:1em auto 0;opacity:.7}
+.theme-memorial .glance dl{justify-content:center}
+.theme-memorial .glance dt{font-family:var(--label);font-weight:400;letter-spacing:.2em;text-transform:uppercase;font-size:.72em;color:var(--accent);text-align:end;align-self:center}
+.theme-memorial .contents a{justify-content:center;gap:1em}
+.theme-memorial .c-lead{display:none}
+.theme-memorial .c-n{font-style:italic;color:var(--muted)}
+.theme-memorial .welcome .prose,.theme-memorial .thanks .prose{text-align:center;font-weight:300;font-size:1.04em;line-height:1.55}
+.theme-memorial .sec{text-align:center;margin:2em 0 1.5em}
+.theme-memorial .sec-t{font-family:var(--label);font-weight:400;letter-spacing:.34em;text-transform:uppercase;font-size:.9em;color:var(--accent)}
+.theme-memorial .sec-s{font-style:italic;color:var(--muted);margin-top:.4em;font-size:.95em}
+.theme-memorial .entry{grid-template-columns:minmax(0,1fr);text-align:center;margin-bottom:2.1em}
+.theme-memorial .e-main{display:flex;flex-direction:column;align-items:center}
+.theme-memorial .e-kind{order:-2;font-family:var(--label);font-weight:400;letter-spacing:.34em;text-transform:uppercase;font-size:.7em;color:var(--accent);margin-bottom:.5em}
+.theme-memorial .e-title{font-weight:300;font-size:1.55em;line-height:1.2;text-wrap:balance}
+.theme-memorial .e-sub{font-style:italic;color:var(--muted)}
+.theme-memorial .e-by{font-style:italic;color:var(--muted);margin-top:.2em}
+.theme-memorial .e-perf{color:#46525a;margin-top:.3em;font-size:.95em}
+.theme-memorial .e-dur,.theme-memorial .e-time{display:none}
+.theme-memorial .e-note{text-align:center;font-weight:300;font-size:.97em;max-width:28em;margin:.8em auto 0}
+.theme-memorial .e-text{text-align:center;font-style:italic;font-weight:300;line-height:1.6;margin-top:.9em;color:#363f44}
+.theme-memorial .interval{justify-content:center;margin:1.8em 0;color:var(--accent);font-family:var(--label);font-weight:400;letter-spacing:.3em;text-transform:uppercase;font-size:.72em}
+.theme-memorial .interval::before,.theme-memorial .interval::after{content:"";width:3em;height:1px;background:var(--line)}
+.theme-memorial .group{text-align:center}
+.theme-memorial .roll{margin-top:1.2em}
+.theme-memorial .p{justify-content:center;flex-direction:column;align-items:center;gap:0;padding:.35em 0}
+.theme-memorial .p-name{font-size:1.06em}
+.theme-memorial .p-role{font-style:italic;color:var(--muted);font-size:.9em}
+.theme-memorial .p-bio{font-weight:300;font-size:.9em;color:#46525a;text-align:center;max-width:26em}
+.theme-memorial .group-crew .p{flex-direction:row;justify-content:center;gap:.6em}
+.theme-memorial .group-crew .p-role{order:1;font-style:normal;font-family:var(--label);letter-spacing:.16em;text-transform:uppercase;font-size:.7em;align-self:center}
+.theme-memorial .group-crew .p-name{order:2}
+.theme-memorial .lines{color:var(--ink);opacity:.18}
+.theme-memorial .cover-sheet{display:block;text-align:center;border-bottom:1px solid var(--line);padding-bottom:1.3em;margin-bottom:1.4em}
+.theme-memorial .cover-sheet .c-title{font-size:2.5em;margin-top:.9em}
+.theme-memorial .cover-sheet .c-title::after{margin-top:.6em}
+.theme-memorial .cover-sheet .c-meta{position:static;margin-top:1.3em;display:flex;gap:1.6em;justify-content:center;flex-wrap:wrap}
+.theme-memorial .cover-sheet .c-org{position:static;margin-top:.8em}
+.theme-memorial .page-sheet{--base:8.8pt}
+.theme-memorial .page-sheet .p{flex-direction:row;justify-content:center;gap:.6em;padding:.05em 0}
+.theme-memorial .page-sheet .roll{margin-top:.6em}
+.theme-memorial .page-sheet .blk-h::after{margin-top:.5em}
+.theme-memorial .page-sheet .cover-sheet .c-title{font-size:2em;margin-top:.6em}
+.theme-memorial .page-sheet .cover-sheet .c-kind{margin:0}
+.theme-memorial .page-sheet .cover-sheet{padding-bottom:.9em;margin-bottom:1em}
+.theme-memorial .page-sheet .entry{margin-bottom:.8em}
+.theme-memorial .page-sheet .sec{margin:1em 0 .8em}
+.theme-memorial .page-sheet .e-title{font-size:1.3em}
+.theme-memorial .page-sheet .group{margin-bottom:.7em}
+.theme-memorial .page-sheet .e-title{font-size:1.2em}
+.theme-memorial .page-sheet .b-sponsors ul{display:flex;flex-wrap:wrap;justify-content:center;gap:.1em 1.2em}
+.theme-memorial .s-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:1.4em;border-top:1px solid var(--line);padding-top:.9em;margin-top:.8em;font-style:italic;color:var(--muted)}
+.theme-memorial .s-foot .qr{width:4.8em;height:4.8em;padding:0;background:none}
+.theme-memorial .s-foot .b-qr{text-align:start}
+.theme-memorial .w-hero{background:linear-gradient(#f8f9f7,#e9eeec 70%,#c3d2ce);text-align:center;padding:5rem 0 9rem}
+.theme-memorial .glance dd{text-align:start}
+.theme-memorial .web-cover{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center}
+.theme-memorial .w-hero .c-title{font-size:clamp(2.3rem,10vw,3rem);margin-top:1.6rem}
+.theme-memorial .w-hero .c-meta{position:static;margin-top:2rem;font-size:.74rem}
+.theme-memorial .w-hero .c-run{margin-top:1.2rem;font-style:italic;color:var(--muted);font-size:.92rem}
+.theme-memorial .w-nav a{font-family:var(--label);letter-spacing:.16em;text-transform:uppercase;font-size:.7rem;color:var(--accent)}
+.theme-memorial .w-sec{text-align:center}
+.theme-memorial.web .entry{border-top:0;padding:1.2rem 0}
+.theme-memorial.web .e-title{font-size:1.45rem}
+.theme-memorial .e-more summary{color:var(--accent);font-family:var(--label);letter-spacing:.2em;text-transform:uppercase;font-size:.7rem}
+.theme-memorial .p{border-top:0}
+.theme-memorial .sec,.theme-memorial .interval{border-top:0}
+.theme-memorial .w-sponsors ul{justify-content:center}
+.theme-memorial .w-foot{text-align:center}
+.theme-memorial .w-foot .cal{justify-self:center;color:var(--accent);font-family:var(--label);letter-spacing:.2em;text-transform:uppercase;font-size:.72rem}
+</style>
+</head>
+<body>
+<div class="doc theme-memorial" style="--pw:148.5mm;--ph:210mm;--sw:297mm;--k:1.0000"><main class="stage reading"><p class="guide"><b>Pages in reading order, for review on a screen.</b> To print a booklet, use the booklet file: it sets the sheets in the right order.</p>
+<section class="page page-cover" id="page-1" data-page="1" data-side="right"><div class="art" aria-hidden="true"><svg viewBox="0 0 100 140" preserveAspectRatio="xMidYMax slice">
+<defs>
+<linearGradient id="mds" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8f9f7"/><stop offset=".62" stop-color="#e9eeec"/><stop offset="1" stop-color="#c3d2ce"/></linearGradient>
+<radialGradient id="mdg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="100" height="140" fill="url(#mds)"/>
+<circle cx="50" cy="112" r="40" fill="url(#mdg)"/>
+<circle cx="50" cy="112" r="9" fill="#f4f1e6" opacity=".95"/>
+<path d="M0 112h100" stroke="#8fa8a2" stroke-width=".18"/>
+<path d="M0 112h100V140H0z" fill="#b6c8c3" opacity=".55"/>
+</svg></div><div class="cover fit">
+<p class="c-kind" dir="auto">Order of service</p>
+<h1 class="c-title" dir="auto">Margaret Ellen Hartley</h1>
+<p class="c-sub" dir="auto">1941 to 2027</p>
+<div class="c-meta"><p class="c-date" dir="auto">Thursday, 4 February 2027 · 11:00 GMT</p><p class="c-venue" dir="auto">St Aldhelm&#39;s Church</p></div>
+<p class="c-org" dir="auto">The Hartley family</p>
+</div></section>
+<section class="page page-flow" id="page-2" data-page="2" data-side="left"><div class="art" aria-hidden="true"></div><div class="p-inner"><header class="runhead" dir="auto">Margaret Ellen Hartley</header><div class="p-main fit"><div class="glance"><h2 class="blk-h">At a glance</h2><dl><div class="g-row"><dt>Date</dt><dd dir="auto">Thursday, 4 February 2027</dd></div><div class="g-row"><dt>Time</dt><dd dir="auto">11:00 GMT</dd></div><div class="g-row"><dt>Venue</dt><dd dir="auto">St Aldhelm&#39;s Church, Wexcombe</dd></div><div class="g-row"><dt>Hosted by</dt><dd dir="auto">The Hartley family</dd></div></dl></div>
+<nav class="contents" aria-label="Contents"><h2 class="blk-h">Contents</h2><ol><li><a href="#page-3"><span class="c-t" dir="auto">Running order</span><span class="c-lead" aria-hidden="true"></span><span class="c-n">3</span></a></li><li><a href="#page-6"><span class="c-t" dir="auto">Taking part</span><span class="c-lead" aria-hidden="true"></span><span class="c-n">6</span></a></li><li><a href="#page-6"><span class="c-t" dir="auto">Production team</span><span class="c-lead" aria-hidden="true"></span><span class="c-n">6</span></a></li><li><a href="#page-7"><span class="c-t" dir="auto">With thanks</span><span class="c-lead" aria-hidden="true"></span><span class="c-n">7</span></a></li></ol></nav>
+<div class="welcome"><h2 class="blk-h">Welcome</h2><div class="prose"><p dir="auto">Thank you for coming to remember Margaret. She would want us to listen to good music, to be kind to one another, and to stay for tea.</p></div></div></div></div><div class="folio">2</div></section>
+<section class="page page-flow" id="page-3" data-page="3" data-side="right"><div class="art" aria-hidden="true"></div><div class="p-inner"><header class="runhead" dir="auto">Margaret Ellen Hartley</header><div class="p-main fit"><article class="entry t-moment" data-type="moment" data-n="1">
+<div class="e-main"><h3 class="e-title" dir="auto">Entrance</h3><p class="e-sub" dir="auto">Quiet organ music</p></div>
+</article>
+<article class="entry t-speech" data-type="speech" data-n="2">
+<div class="e-main"><p class="e-kind">Address</p><h3 class="e-title" dir="auto">Welcome and prayer</h3><p class="e-perf" dir="auto">The Reverend Colin Marsh</p></div>
+</article>
+<article class="entry t-hymn" data-type="hymn" data-n="3">
+<div class="e-main"><p class="e-kind">Hymn</p><h3 class="e-title" dir="auto">Abide with Me</h3><p class="e-by" dir="auto">Henry Francis Lyte</p><div class="e-text"><p class="stanza" dir="auto">Abide with me; fast falls the eventide;<br>The darkness deepens; Lord, with me abide.<br>When other helpers fail and comforts flee,<br>Help of the helpless, O abide with me.</p><p class="stanza" dir="auto">Swift to its close ebbs out life&#39;s little day;<br>Earth&#39;s joys grow dim, its glories pass away;<br>Change and decay in all around I see;<br>O thou who changest not, abide with me.</p></div></div>
+</article></div></div><div class="folio">3</div></section>
+<section class="page page-flow" id="page-4" data-page="4" data-side="left"><div class="art" aria-hidden="true"></div><div class="p-inner"><header class="runhead" dir="auto">Margaret Ellen Hartley</header><div class="p-main fit"><article class="entry t-reading" data-type="reading" data-n="4">
+<div class="e-main"><p class="e-kind">Reading</p><h3 class="e-title" dir="auto">Remember</h3><p class="e-by" dir="auto">Christina Rossetti</p><p class="e-perf" dir="auto">Read by Philippa Hartley</p><div class="e-text"><p class="stanza" dir="auto">Remember me when I am gone away,<br>Gone far away into the silent land;<br>When you can no more hold me by the hand,<br>Nor I half turn to go yet turning stay.<br>Remember me when no more day by day<br>You tell me of our future that you plann&#39;d:<br>Only remember me; you understand<br>It will be late to counsel then or pray.</p><p class="stanza" dir="auto">Yet if you should forget me for a while<br>And afterwards remember, do not grieve:<br>For if the darkness and corruption leave<br>A vestige of the thoughts that once I had,<br>Better by far you should forget and smile<br>Than that you should remember and be sad.</p></div></div>
+</article>
+<article class="entry t-speech" data-type="speech" data-n="5">
+<div class="e-main"><p class="e-kind">Address</p><h3 class="e-title" dir="auto">Tribute</h3><p class="e-sub" dir="auto">Her life in the village</p><p class="e-perf" dir="auto">Eleanor Hartley-Price, her granddaughter</p></div>
+</article></div></div><div class="folio">4</div></section>
+<section class="page page-flow" id="page-5" data-page="5" data-side="right"><div class="art" aria-hidden="true"></div><div class="p-inner"><header class="runhead" dir="auto">Margaret Ellen Hartley</header><div class="p-main fit"><article class="entry t-moment" data-type="moment" data-n="6">
+<div class="e-main"><h3 class="e-title" dir="auto">A time of quiet</h3><p class="e-sub" dir="auto">Please stay seated</p></div>
+</article>
+<article class="entry t-hymn" data-type="hymn" data-n="7">
+<div class="e-main"><p class="e-kind">Hymn</p><h3 class="e-title" dir="auto">The Lord&#39;s My Shepherd</h3><p class="e-by" dir="auto">Scottish Psalter, 1650</p><div class="e-text"><p class="stanza" dir="auto">The Lord&#39;s my shepherd, I&#39;ll not want.<br>He makes me down to lie<br>In pastures green: he leadeth me<br>The quiet waters by.</p><p class="stanza" dir="auto">My soul he doth restore again;<br>And me to walk doth make<br>Within the paths of righteousness,<br>Ev&#39;n for his own name&#39;s sake.</p></div></div>
+</article>
+<article class="entry t-speech" data-type="speech" data-n="8">
+<div class="e-main"><p class="e-kind">Address</p><h3 class="e-title" dir="auto">Commendation and blessing</h3><p class="e-perf" dir="auto">The Reverend Colin Marsh</p></div>
+</article></div></div><div class="folio">5</div></section>
+<section class="page page-flow" id="page-6" data-page="6" data-side="left"><div class="art" aria-hidden="true"></div><div class="p-inner"><header class="runhead" dir="auto">Margaret Ellen Hartley</header><div class="p-main fit"><article class="entry t-moment" data-type="moment" data-n="9">
+<div class="e-main"><h3 class="e-title" dir="auto">Leaving</h3><p class="e-sub" dir="auto">Family first, then friends</p></div>
+</article>
+<section class="group"><h2 class="blk-h g-head" dir="auto">Taking part</h2><ul class="roll"><li class="p"><span class="p-name" dir="auto">The Reverend Colin Marsh</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Leading the service</span></li><li class="p"><span class="p-name" dir="auto">Philippa Hartley</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Reading</span></li><li class="p"><span class="p-name" dir="auto">Eleanor Hartley-Price</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Tribute</span></li><li class="p"><span class="p-name" dir="auto">Gordon Whitlock</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Organ</span></li></ul></section>
+<section class="group group-crew"><h2 class="blk-h g-head" dir="auto">Production team</h2><ul class="roll"><li class="p"><span class="p-name" dir="auto">Pennyfeather and Sons</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Funeral directors</span></li></ul></section></div></div><div class="folio">6</div></section>
+<section class="page page-flow" id="page-7" data-page="7" data-side="right"><div class="art" aria-hidden="true"></div><div class="p-inner"><header class="runhead" dir="auto">Margaret Ellen Hartley</header><div class="p-main fit"><div class="thanks"><h2 class="blk-h">With thanks</h2><div class="prose"><p dir="auto">The family thanks you for coming. Refreshments follow at the Church Rooms. Donations in Margaret&#39;s memory may be given to the Wexcombe Garden Society.</p></div></div></div></div><div class="folio">7</div></section>
+<section class="page page-back" id="page-8" data-page="8" data-side="left"><div class="art" aria-hidden="true"><svg viewBox="0 0 100 140" preserveAspectRatio="xMidYMax slice">
+<defs>
+<linearGradient id="mds" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8f9f7"/><stop offset=".62" stop-color="#e9eeec"/><stop offset="1" stop-color="#c3d2ce"/></linearGradient>
+<radialGradient id="mdg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffffff" stop-opacity=".95"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="100" height="140" fill="url(#mds)"/>
+<circle cx="50" cy="112" r="30" fill="url(#mdg)"/>
+<circle cx="50" cy="112" r="7" fill="#f4f1e6" opacity=".95"/>
+<path d="M0 112h100" stroke="#8fa8a2" stroke-width=".18"/>
+<path d="M0 112h100V140H0z" fill="#b6c8c3" opacity=".55"/>
+</svg></div><div class="back fit"><div class="b-qr"><div class="qr"><svg class="qr-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges" role="img"><title>Read this programme on your phone</title><rect width="33" height="33" fill="#ffffff"/><path d="M2 2h7v1h-7zM11 2h2v1h-2zM14 2h1v1h-1zM17 2h2v1h-2zM21 2h2v1h-2zM24 2h7v1h-7zM2 3h1v1h-1zM8 3h1v1h-1zM12 3h2v1h-2zM19 3h2v1h-2zM22 3h1v1h-1zM24 3h1v1h-1zM30 3h1v1h-1zM2 4h1v1h-1zM4 4h3v1h-3zM8 4h1v1h-1zM10 4h1v1h-1zM14 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM20 4h1v1h-1zM24 4h1v1h-1zM26 4h3v1h-3zM30 4h1v1h-1zM2 5h1v1h-1zM4 5h3v1h-3zM8 5h1v1h-1zM10 5h2v1h-2zM13 5h1v1h-1zM19 5h1v1h-1zM24 5h1v1h-1zM26 5h3v1h-3zM30 5h1v1h-1zM2 6h1v1h-1zM4 6h3v1h-3zM8 6h1v1h-1zM10 6h2v1h-2zM15 6h3v1h-3zM21 6h2v1h-2zM24 6h1v1h-1zM26 6h3v1h-3zM30 6h1v1h-1zM2 7h1v1h-1zM8 7h1v1h-1zM10 7h9v1h-9zM24 7h1v1h-1zM30 7h1v1h-1zM2 8h7v1h-7zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM18 8h1v1h-1zM20 8h1v1h-1zM22 8h1v1h-1zM24 8h7v1h-7zM10 9h3v1h-3zM14 9h2v1h-2zM17 9h2v1h-2zM20 9h1v1h-1zM2 10h1v1h-1zM4 10h5v1h-5zM12 10h2v1h-2zM16 10h2v1h-2zM19 10h1v1h-1zM21 10h1v1h-1zM24 10h5v1h-5zM2 11h1v1h-1zM4 11h4v1h-4zM9 11h5v1h-5zM18 11h5v1h-5zM24 11h3v1h-3zM30 11h1v1h-1zM2 12h4v1h-4zM7 12h4v1h-4zM13 12h1v1h-1zM17 12h2v1h-2zM22 12h2v1h-2zM25 12h2v1h-2zM2 13h4v1h-4zM10 13h1v1h-1zM12 13h1v1h-1zM14 13h1v1h-1zM16 13h1v1h-1zM20 13h4v1h-4zM25 13h1v1h-1zM27 13h1v1h-1zM29 13h1v1h-1zM2 14h1v1h-1zM8 14h1v1h-1zM11 14h4v1h-4zM17 14h1v1h-1zM19 14h1v1h-1zM21 14h1v1h-1zM27 14h2v1h-2zM2 15h2v1h-2zM5 15h1v1h-1zM7 15h1v1h-1zM9 15h3v1h-3zM15 15h2v1h-2zM18 15h1v1h-1zM20 15h2v1h-2zM23 15h4v1h-4zM30 15h1v1h-1zM2 16h4v1h-4zM8 16h1v1h-1zM12 16h7v1h-7zM22 16h1v1h-1zM24 16h5v1h-5zM2 17h2v1h-2zM5 17h1v1h-1zM7 17h1v1h-1zM10 17h1v1h-1zM13 17h3v1h-3zM17 17h1v1h-1zM22 17h2v1h-2zM26 17h1v1h-1zM29 17h1v1h-1zM2 18h2v1h-2zM5 18h7v1h-7zM13 18h1v1h-1zM16 18h1v1h-1zM19 18h1v1h-1zM21 18h1v1h-1zM27 18h2v1h-2zM2 19h2v1h-2zM9 19h1v1h-1zM13 19h2v1h-2zM18 19h2v1h-2zM21 19h6v1h-6zM28 19h1v1h-1zM30 19h1v1h-1zM2 20h1v1h-1zM7 20h3v1h-3zM17 20h1v1h-1zM20 20h1v1h-1zM22 20h1v1h-1zM26 20h1v1h-1zM28 20h1v1h-1zM2 21h1v1h-1zM5 21h3v1h-3zM13 21h2v1h-2zM16 21h1v1h-1zM18 21h1v1h-1zM21 21h2v1h-2zM29 21h1v1h-1zM2 22h1v1h-1zM4 22h1v1h-1zM8 22h1v1h-1zM10 22h1v1h-1zM12 22h3v1h-3zM17 22h10v1h-10zM28 22h3v1h-3zM10 23h1v1h-1zM12 23h1v1h-1zM15 23h2v1h-2zM18 23h3v1h-3zM22 23h1v1h-1zM26 23h5v1h-5zM2 24h7v1h-7zM11 24h1v1h-1zM14 24h4v1h-4zM21 24h2v1h-2zM24 24h1v1h-1zM26 24h3v1h-3zM2 25h1v1h-1zM8 25h1v1h-1zM10 25h1v1h-1zM13 25h1v1h-1zM15 25h1v1h-1zM21 25h2v1h-2zM26 25h1v1h-1zM30 25h1v1h-1zM2 26h1v1h-1zM4 26h3v1h-3zM8 26h1v1h-1zM10 26h1v1h-1zM12 26h1v1h-1zM14 26h1v1h-1zM16 26h4v1h-4zM22 26h5v1h-5zM28 26h2v1h-2zM2 27h1v1h-1zM4 27h3v1h-3zM8 27h1v1h-1zM10 27h4v1h-4zM18 27h1v1h-1zM21 27h3v1h-3zM25 27h1v1h-1zM27 27h4v1h-4zM2 28h1v1h-1zM4 28h3v1h-3zM8 28h1v1h-1zM10 28h4v1h-4zM15 28h1v1h-1zM17 28h4v1h-4zM23 28h7v1h-7zM2 29h1v1h-1zM8 29h1v1h-1zM13 29h1v1h-1zM17 29h2v1h-2zM22 29h1v1h-1zM24 29h4v1h-4zM29 29h1v1h-1zM2 30h7v1h-7zM10 30h1v1h-1zM16 30h2v1h-2zM19 30h1v1h-1zM21 30h1v1h-1zM23 30h4v1h-4zM28 30h1v1h-1z" fill="#2a3135"/></svg></div><p class="b-qr-cap" dir="auto">Read this programme on your phone</p><p class="b-url">example.com/hartley-service</p></div><div class="b-foot"><p dir="auto">The Hartley family</p><p dir="auto">St Aldhelm&#39;s Church, Wexcombe</p></div></div></section></main></div>
+<script>(function(){function over(p){return[].some.call(p.querySelectorAll('.fit'),function(f){return f.scrollHeight>f.clientHeight+1})}
+function fit(){var bad=0;document.querySelectorAll('.page').forEach(function(p){var s=1;p.style.setProperty('--scale','1');while(over(p)&&s>0.5){s=Math.round((s-0.02)*100)/100;p.style.setProperty('--scale',String(s))}p.setAttribute('data-scale',String(s));if(over(p))bad++});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok')}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

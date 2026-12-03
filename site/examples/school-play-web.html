@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-fit="ok" data-format="web">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d0c0b">
+<title>The Clockmaker&#39;s Garden · Programme</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&amp;family=Oswald:wght@400;500;600&amp;family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;display=swap">
+<style>
+
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:4.2rem}
+body{background:#fff}
+.web{background:var(--paper);color:var(--ink);font-family:var(--text);font-size:17px;line-height:1.5;overflow-wrap:anywhere;min-height:100vh}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:10px;top:-60px;background:var(--ink);color:var(--paper);padding:.5rem .8rem;z-index:20}
+.skip:focus{top:10px}
+.w-wrap{max-width:40rem;margin:0 auto;padding:0 1.15rem}
+.art{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.w-hero{position:relative;overflow:hidden}
+.w-hero .w-wrap{position:relative;z-index:1}
+.w-nav{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}
+.w-nav ul{display:flex;gap:.4rem;list-style:none;overflow-x:auto;padding:.6rem 1.15rem;max-width:40rem;margin:0 auto;scrollbar-width:none}
+.w-nav ul::-webkit-scrollbar{display:none}
+.w-nav a{display:block;white-space:nowrap;text-decoration:none;padding:.35rem .8rem;border:1px solid var(--line);border-radius:99px;font-size:.88rem}
+.w-sec{padding:2.2rem 0 .6rem}
+.w-sec>.w-wrap>.blk-h{margin-bottom:1.1rem}
+.glance dl{display:grid;grid-template-columns:auto 1fr;gap:.45rem 1.1rem}
+.g-row{display:contents}
+.glance dt{white-space:nowrap}
+.prose p+p{margin-top:.8em}
+.entry{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:1rem;padding:1rem 0;border-top:1px solid var(--line)}
+.entry.has-time{grid-template-columns:auto minmax(0,1fr) auto}
+.e-main{min-width:0}
+.e-dur,.e-time{white-space:nowrap}
+.e-more{margin-top:.6rem}
+.e-more summary{cursor:pointer;display:inline-block;padding:.2rem 0;font-size:.9rem;list-style:none}
+.e-more summary::-webkit-details-marker{display:none}
+.e-more summary::after{content:" +"}
+.e-more[open] summary::after{content:" \2212"}
+.e-more .e-text,.e-more .e-note{margin-top:.6rem}
+.e-text .stanza+.stanza{margin-top:.8em}
+.e-note p+p{margin-top:.5em}
+.sec{padding:1.6rem 0 .4rem;border-top:1px solid var(--line)}
+.sec-s{display:block}
+.interval{display:flex;justify-content:space-between;gap:1rem;padding:.9rem 0;border-top:1px solid var(--line)}
+.group{margin-bottom:1.8rem}
+.group .blk-h{margin-bottom:.7rem}
+.roll{list-style:none}
+.p{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .6rem;padding:.35rem 0;border-top:1px solid var(--line)}
+.p-name{order:1;font-weight:600}
+.p-lead{display:none}
+.p-role{order:3}
+.p-bio{order:4;flex-basis:100%;margin-top:.1rem;font-size:.94rem}
+.w-sponsors ul{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem 1.4rem}
+.w-foot{margin-top:3rem;padding:2rem 0 3.5rem;border-top:1px solid var(--line);font-size:.92rem}
+.w-foot .w-wrap{display:grid;gap:.8rem}
+.cal{display:inline-block;justify-self:start;padding:.55rem 1rem;border:1px solid currentColor;border-radius:.4rem;text-decoration:none;font-weight:600}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.w-nav,.cal,.skip{display:none}}
+.theme-playbill{--paper:#fcfbf8;--ink:#15130f;--muted:#5a564e;--accent:#b3121f;--gold:#e8b64a;--line:#d9d4c8;--black:#0d0c0b;
+  --display:"Abril Fatface","Playfair Display",Georgia,serif;--label:"Oswald","Arial Narrow",Impact,sans-serif;--text:"Libre Baskerville","Baskerville",Georgia,serif;--base:8.9pt;--cols:1}
+.theme-playbill .page-cover,.theme-playbill .page-back{background:radial-gradient(ellipse at 50% 0,#2a2522 0,#0d0c0b 70%);color:#fff7e6}
+.theme-playbill .cover{align-items:center;justify-content:center;text-align:center;padding:9em 6.6em 8em;z-index:1}
+.theme-playbill .c-kind{font-family:var(--label);font-weight:500;letter-spacing:.42em;text-transform:uppercase;color:var(--gold);font-size:.95em;margin-bottom:1.6em}
+.theme-playbill .c-title{font-family:var(--display);font-weight:400;font-size:3.7em;line-height:.98;color:#fff7e6;text-wrap:balance;text-shadow:0 .04em 0 #5a0a12,0 .08em .5em rgba(0,0,0,.6)}
+.theme-playbill .c-sub{font-family:var(--text);font-style:italic;font-size:1.15em;margin-top:1.1em;color:#f0dcc0}
+.theme-playbill .c-meta{margin-top:2.4em;display:grid;gap:.3em;font-family:var(--label);letter-spacing:.2em;text-transform:uppercase;font-size:.98em;background:rgba(13,12,11,.7);padding:.7em 1.2em;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold)}
+.theme-playbill .c-date{color:#fff7e6}
+.theme-playbill .c-venue{color:var(--gold)}
+.theme-playbill .c-org{position:absolute;bottom:2.2em;left:0;right:0;font-family:var(--label);letter-spacing:.3em;text-transform:uppercase;font-size:.8em;color:#e8d9bb}
+.theme-playbill .back{align-items:center;justify-content:center;gap:2em;text-align:center;padding:5em 6.4em 4em;z-index:1}
+.theme-playbill .b-sponsors{background:rgba(13,12,11,.78);padding:1em 1.6em;border:1px solid var(--gold)}
+.theme-playbill .b-sponsors h2{font-family:var(--label);font-weight:500;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-size:.95em}
+.theme-playbill .b-sponsors ul{list-style:none;margin-top:.7em;display:grid;gap:.25em;font-style:italic}
+.theme-playbill .b-qr{display:grid;justify-items:center;gap:.6em;background:rgba(13,12,11,.78);padding:1em 1.6em}
+.theme-playbill .qr{padding:.6em;background:#fff7e6;width:8em;height:8em}
+.theme-playbill .b-qr-cap,.theme-playbill .b-foot{font-family:var(--label);letter-spacing:.22em;text-transform:uppercase;font-size:.82em;color:var(--gold)}
+.theme-playbill .b-url{font-size:.8em;color:#e8d9bb}
+.theme-playbill .b-foot{display:grid;gap:.2em;background:rgba(13,12,11,.78);padding:.6em 1.2em;color:#e8d9bb}
+.theme-playbill .runhead{font-family:var(--label);font-weight:500;letter-spacing:.32em;text-transform:uppercase;font-size:.78em;text-align:left;color:var(--accent);border-bottom:3px solid var(--ink);padding-bottom:.6em}
+.theme-playbill .folio{font-family:var(--label);font-size:.9em;font-weight:600;color:var(--ink)}
+.theme-playbill .blk-h{font-family:var(--label);font-weight:600;letter-spacing:.26em;text-transform:uppercase;font-size:.92em;background:var(--black);color:#fff7e6;padding:.45em .9em;display:block}
+.theme-playbill .blk-h small{color:var(--gold)}
+.theme-playbill .glance dt{font-family:var(--label);font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-size:.9em}
+.theme-playbill .contents a{font-family:var(--text)}
+.theme-playbill .c-n{font-family:var(--label);font-weight:600}
+.theme-playbill .welcome .prose,.theme-playbill .thanks .prose{font-size:.98em}
+.theme-playbill .welcome .prose p:first-child::first-letter{font-family:var(--display);font-size:3.2em;float:left;line-height:.85;padding:.06em .1em 0 0;color:var(--accent)}
+.theme-playbill .sec{margin:1.6em 0 1.2em;border-bottom:3px solid var(--ink);padding-bottom:.35em}
+.theme-playbill .sec-t{font-family:var(--display);font-size:2.5em;line-height:1;color:var(--accent)}
+.theme-playbill .sec-s{font-family:var(--label);letter-spacing:.2em;text-transform:uppercase;font-size:.85em;margin-top:.5em;color:var(--ink)}
+.theme-playbill .entry{margin-bottom:1.35em;padding-bottom:1.1em;border-bottom:1px solid var(--line)}
+.theme-playbill .e-kind{font-family:var(--label);font-weight:600;letter-spacing:.28em;text-transform:uppercase;font-size:.78em;color:var(--accent)}
+.theme-playbill .e-time{font-family:var(--label);font-weight:600;color:var(--accent);padding-top:.25em}
+.theme-playbill .e-title{font-family:var(--display);font-weight:400;font-size:1.55em;line-height:1.1;text-wrap:balance}
+.theme-playbill .e-sub{font-style:italic;color:var(--muted);margin-top:.2em}
+.theme-playbill .e-by{font-family:var(--label);letter-spacing:.14em;text-transform:uppercase;font-size:.85em;margin-top:.3em;color:var(--muted)}
+.theme-playbill .e-perf{font-style:italic;margin-top:.2em}
+.theme-playbill .e-dur{font-family:var(--label);font-weight:500;letter-spacing:.1em;text-transform:uppercase;font-size:.82em;color:var(--muted);padding-top:.5em}
+.theme-playbill .e-note{font-size:.93em;color:#2c2923}
+.theme-playbill .e-text{font-style:italic;font-size:.95em}
+.theme-playbill .interval{background:var(--black);color:#fff7e6;justify-content:center;padding:.55em 1em;font-family:var(--label);letter-spacing:.4em;text-transform:uppercase;font-weight:500;margin:1.4em 0 1.5em}
+.theme-playbill .interval .i-dur{color:var(--gold);letter-spacing:.12em}
+.theme-playbill .group{margin-bottom:1.6em}
+.theme-playbill .roll{margin-top:.9em}
+.theme-playbill .p-lead{display:block;border-bottom:2px dotted #b9b2a1}
+.theme-playbill .p-role{order:1;font-family:var(--label);font-weight:500;letter-spacing:.12em;text-transform:uppercase;font-size:.88em;color:var(--accent)}
+.theme-playbill .p-name{order:3;font-weight:700}
+.theme-playbill .p-bio{font-style:italic;font-size:.88em;color:var(--muted)}
+.theme-playbill .p{padding:.22em 0}
+.theme-playbill .lines{color:var(--ink)}
+.theme-playbill .cover-sheet{display:block;background:var(--black);color:#fff7e6;margin:-3.2em -3.4em 1.4em;padding:2.2em 3.4em 1.5em;border-bottom:5px solid var(--accent)}
+.theme-playbill .cover-sheet .c-kind{margin-bottom:.8em}
+.theme-playbill .cover-sheet .c-title{font-size:3em;text-align:left}
+.theme-playbill .cover-sheet .c-sub{margin-top:.5em}
+.theme-playbill .cover-sheet .c-meta{display:flex;flex-wrap:wrap;gap:.4em 1.6em;background:none;border:0;padding:0;margin-top:1em}
+.theme-playbill .cover-sheet .c-org{position:static;text-align:left;margin-top:.8em}
+.theme-playbill .page-sheet{--base:8.6pt}
+.theme-playbill .page-sheet .p{padding:.05em 0}
+.theme-playbill .page-sheet .group{margin-bottom:.8em}
+.theme-playbill .page-sheet .roll{margin-top:.5em}
+.theme-playbill .page-sheet .blk-h{padding:.3em .8em}
+.theme-playbill .cover-sheet .c-title{font-size:2.5em}
+.theme-playbill .cover-sheet{padding-top:1.6em;padding-bottom:1.1em;margin-bottom:1.1em}
+.theme-playbill .page-sheet .sec{margin:1em 0 .8em}
+.theme-playbill .page-sheet .sec-t{font-size:1.7em}
+.theme-playbill .page-sheet .e-title{font-size:1.25em}
+.theme-playbill .page-sheet .entry{margin-bottom:.8em;padding-bottom:.7em}
+.theme-playbill .page-sheet .b-sponsors{background:none;border:0;padding:0}
+.theme-playbill .page-sheet .b-sponsors ul{display:flex;flex-wrap:wrap;gap:.2em 1.2em}
+.theme-playbill .page-sheet .b-sponsors h2{color:var(--accent)}
+.theme-playbill .s-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:1.4em;border-top:3px solid var(--ink);padding-top:.8em;margin-top:.8em;font-family:var(--label);letter-spacing:.1em;text-transform:uppercase;font-size:.85em}
+.theme-playbill .s-foot .qr{width:5em;height:5em;padding:0;background:none}
+.theme-playbill .s-foot .b-qr{background:none;padding:0}
+.theme-playbill .s-foot .b-qr-cap{color:var(--accent)}
+.theme-playbill .s-foot .b-url{color:var(--muted)}
+.theme-playbill .w-hero{background:radial-gradient(ellipse at 50% 0,#2a2522 0,#0d0c0b 70%);color:#fff7e6;text-align:center;padding:4.5rem 0 3.2rem;min-height:26rem}
+.theme-playbill .web-cover{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center}
+.theme-playbill .w-hero .c-title{font-size:clamp(2.6rem,13vw,3.8rem)}
+.theme-playbill .w-hero .c-meta{font-size:.9rem}
+.theme-playbill .w-hero .c-run{margin-top:1.4rem;font-family:var(--label);letter-spacing:.12em;text-transform:uppercase;font-size:.85rem;color:var(--gold)}
+.theme-playbill .w-nav a{font-family:var(--label);letter-spacing:.16em;text-transform:uppercase;font-size:.82rem;border-radius:0;border-color:var(--ink)}
+.theme-playbill .w-sec .blk-h{margin-bottom:.4rem}
+.theme-playbill.web .e-title{font-size:1.45rem}
+.theme-playbill .w-foot .cal{border-radius:0;font-family:var(--label);letter-spacing:.2em;text-transform:uppercase}
+</style>
+</head>
+<body>
+<div class="doc theme-playbill web">
+<a class="skip" href="#main">Skip to the programme</a>
+<header class="w-hero"><div class="art" aria-hidden="true"><svg viewBox="0 0 100 140" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="pbv" x1="0" x2="1"><stop offset="0" stop-color="#5a0a12"/><stop offset=".5" stop-color="#b3121f"/><stop offset="1" stop-color="#4a0710"/></linearGradient>
+<pattern id="pbs" width="5" height="10" patternUnits="userSpaceOnUse"><rect width="5" height="10" fill="url(#pbv)"/></pattern>
+<linearGradient id="pbl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3d6" stop-opacity=".5"/><stop offset="1" stop-color="#fff3d6" stop-opacity="0"/></linearGradient>
+<linearGradient id="pbd" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset=".4" stop-color="#000" stop-opacity="0"/></linearGradient>
+</defs>
+<path d="M44 0h12L88 132H12z" fill="url(#pbl)"/>
+<path d="M0 0h25C22 40 14 92 7 140H0z" fill="url(#pbs)"/><path d="M0 0h25C22 40 14 92 7 140H0z" fill="url(#pbd)"/>
+<g transform="translate(100 0) scale(-1 1)"><path d="M0 0h25C22 40 14 92 7 140H0z" fill="url(#pbs)"/><path d="M0 0h25C22 40 14 92 7 140H0z" fill="url(#pbd)"/></g>
+<path d="M0 0h100v7q-6.25 5-12.5 0t-12.5 0-12.5 0-12.5 0-12.5 0-12.5 0-12.5 0-12.5 0z" fill="#8c0f1b"/>
+<path d="M0 7q6.25 5 12.5 0t12.5 0 12.5 0 12.5 0 12.5 0 12.5 0 12.5 0 12.5 0" fill="none" stroke="#e8b64a" stroke-width=".5"/>
+<rect y="132" width="100" height="8" fill="#1a1411"/><path d="M0 132h100" stroke="#e8b64a" stroke-width=".25"/>
+</svg></div><div class="w-wrap"><div class="web-cover">
+<p class="c-kind" dir="auto">Programme</p>
+<h1 class="c-title" dir="auto">The Clockmaker&#39;s Garden</h1>
+<p class="c-sub" dir="auto">A play in two acts by Year 6</p>
+<div class="c-meta"><p class="c-date" dir="auto">Friday, 18 June 2027 · 18:00 BST</p><p class="c-venue" dir="auto">Millbrook School Hall</p></div>
+<p class="c-run" dir="auto">Running time: 1 h 03 min, including one 15 min interval</p>
+</div></div></header>
+<nav class="w-nav" aria-label="Sections"><ul><li><a href="#glance">At a glance</a></li><li><a href="#welcome">Welcome</a></li><li><a href="#order">Running order</a></li><li><a href="#people">Cast, in order of appearance</a></li><li><a href="#crew">Production team</a></li><li><a href="#thanks">With thanks</a></li><li><a href="#supporters">Supporters</a></li></ul></nav>
+<main id="main">
+<section class="w-sec" id="glance" aria-labelledby="glance-h"><div class="w-wrap"><div class="glance"><h2 class="blk-h" id="glance-h">At a glance</h2><dl><div class="g-row"><dt>Date</dt><dd dir="auto">Friday, 18 June 2027</dd></div><div class="g-row"><dt>Time</dt><dd dir="auto">18:00 BST</dd></div><div class="g-row"><dt>Venue</dt><dd dir="auto">Millbrook School Hall</dd></div><div class="g-row"><dt>Presented by</dt><dd dir="auto">Millbrook Junior School Drama Club</dd></div><div class="g-row"><dt>Running time</dt><dd dir="auto">1 h 03 min, including one 15 min interval</dd></div><div class="g-row"><dt>Ends about</dt><dd dir="auto">19:03</dd></div></dl></div></div></section>
+<section class="w-sec" id="welcome" aria-labelledby="welcome-h"><div class="w-wrap"><div class="welcome"><h2 class="blk-h" id="welcome-h">Welcome</h2><div class="prose"><p dir="auto">Welcome to our summer play. Year 6 wrote it together in the spring term, one scene at a time, and then argued happily about every line.</p><p dir="auto">The cast has rehearsed after school since April. Please clap loudly, especially for the stage crew.</p></div></div></div></section>
+<section class="w-sec" id="order" aria-labelledby="order-h"><div class="w-wrap"><h2 class="blk-h" id="order-h">Running order</h2><div class="w-order"><h2 class="sec"><span class="sec-t" dir="auto">Act One</span><span class="sec-s" dir="auto">A town where every clock has stopped</span></h2>
+<article class="entry t-scene" data-type="scene" data-n="1">
+<div class="e-main"><p class="e-kind">Scene</p><h3 class="e-title" dir="auto">The silent square</h3><p class="e-sub" dir="auto">Morning, the market square</p></div><div class="e-dur">8 min</div>
+</article>
+<article class="entry t-scene" data-type="scene" data-n="2">
+<div class="e-main"><p class="e-kind">Scene</p><h3 class="e-title" dir="auto">The clockmaker&#39;s shop</h3><p class="e-sub" dir="auto">Midday, inside the shop</p></div><div class="e-dur">10 min</div>
+</article>
+<article class="entry t-scene" data-type="scene" data-n="3">
+<div class="e-main"><p class="e-kind">Scene</p><h3 class="e-title" dir="auto">The locked gate</h3><p class="e-sub" dir="auto">Afternoon, the garden wall</p></div><div class="e-dur">7 min</div>
+</article>
+<div class="interval"><span class="i-label" dir="auto">Interval</span><span class="i-dur">15 min</span></div>
+<h2 class="sec"><span class="sec-t" dir="auto">Act Two</span><span class="sec-s" dir="auto">The garden at night</span></h2>
+<article class="entry t-scene" data-type="scene" data-n="4">
+<div class="e-main"><p class="e-kind">Scene</p><h3 class="e-title" dir="auto">Gears in the grass</h3><p class="e-sub" dir="auto">Evening, the garden</p></div><div class="e-dur">9 min</div>
+</article>
+<article class="entry t-scene" data-type="scene" data-n="5">
+<div class="e-main"><p class="e-kind">Scene</p><h3 class="e-title" dir="auto">The council meets</h3><p class="e-sub" dir="auto">Night, the town hall</p></div><div class="e-dur">8 min</div>
+</article>
+<article class="entry t-scene" data-type="scene" data-n="6">
+<div class="e-main"><p class="e-kind">Scene</p><h3 class="e-title" dir="auto">Sunrise</h3><p class="e-sub" dir="auto">Dawn, the market square</p></div><div class="e-dur">6 min</div>
+</article></div></div></section>
+<section class="w-sec" id="people" aria-labelledby="people-h"><div class="w-wrap"><section class="group"><h2 class="blk-h g-head" dir="auto">Cast, in order of appearance</h2><ul class="roll"><li class="p"><span class="p-name" dir="auto">Maya Thornton</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Pip, the apprentice</span><p class="p-bio" dir="auto">Maya loves climbing frames and her cat, Biscuit.</p></li><li class="p"><span class="p-name" dir="auto">Oscar Adeyemi</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Mr Tock, the clockmaker</span></li><li class="p"><span class="p-name" dir="auto">Lena Brandt</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">The Mayor</span></li><li class="p"><span class="p-name" dir="auto">Ravi Menon</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Town crier</span></li><li class="p"><span class="p-name" dir="auto">Isla Fairbairn</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Gardener</span></li><li class="p"><span class="p-name" dir="auto">Theo Marchetti</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Narrator</span></li><li class="p"><span class="p-name" dir="auto">Amara Diallo</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Mrs Tick</span></li><li class="p"><span class="p-name" dir="auto">Jack Whitcombe</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Councillor One</span></li><li class="p"><span class="p-name" dir="auto">Sana Qureshi</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Councillor Two</span></li><li class="p"><span class="p-name" dir="auto">Freddie Lund</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">The Fox</span></li></ul></section></div></section>
+<section class="w-sec" id="crew" aria-labelledby="crew-h"><div class="w-wrap"><section class="group group-crew"><h2 class="blk-h g-head" dir="auto">Production team</h2><ul class="roll"><li class="p"><span class="p-name" dir="auto">Ms Eleanor Prosser</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Director</span></li><li class="p"><span class="p-name" dir="auto">Mr Daniel Okoye</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Assistant director</span></li><li class="p"><span class="p-name" dir="auto">Hattie Nguyen</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Stage manager</span></li><li class="p"><span class="p-name" dir="auto">Year 5 Tech Club</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Lighting</span></li><li class="p"><span class="p-name" dir="auto">Kofi Mensah</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Sound</span></li><li class="p"><span class="p-name" dir="auto">Parents&#39; sewing group</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Costumes</span></li><li class="p"><span class="p-name" dir="auto">Class 6B</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Scenery</span></li></ul></section></div></section>
+<section class="w-sec" id="thanks" aria-labelledby="thanks-h"><div class="w-wrap"><div class="thanks"><h2 class="blk-h" id="thanks-h">With thanks</h2><div class="prose"><p dir="auto">Thank you to Mr Abbott for building the clock tower, and to the kitchen team for the interval biscuits.</p></div></div></div></section>
+<section class="w-sec" id="supporters" aria-labelledby="supporters-h"><div class="w-wrap"><div class="w-sponsors"><h2 class="blk-h" id="supporters-h">Supporters</h2><ul><li dir="auto">Millbrook Parents&#39; Association</li><li dir="auto">Hartley Lane Garden Centre</li></ul></div></div></section>
+</main>
+<footer class="w-foot"><div class="w-wrap"><a class="cal" href="data:text/calendar;charset=utf-8,BEGIN%3AVCALENDAR%0D%0AVERSION%3A2.0%0D%0APRODID%3A-%2F%2Fprogram-md%2F%2FEN%0D%0ABEGIN%3AVEVENT%0D%0AUID%3A2027-06-18-18%3A00%40program-md.invalid%0D%0ADTSTAMP%3A20260101T000000Z%0D%0ADTSTART%3BTZID%3DEurope%2FLondon%3A20270618T180000%0D%0ADTEND%3BTZID%3DEurope%2FLondon%3A20270618T190300%0D%0ASUMMARY%3AThe%20Clockmaker&#39;s%20Garden%0D%0ALOCATION%3AMillbrook%20School%20Hall%0D%0AEND%3AVEVENT%0D%0AEND%3AVCALENDAR%0D%0A" download="programme.ics">Add to calendar</a><p dir="auto">Millbrook Junior School Drama Club</p><p dir="auto">Millbrook School Hall</p></div></footer>
+</div>
+
+</body>
+</html>

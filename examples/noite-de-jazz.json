@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/program-md.schema.json",
+  "kind": "concert",
+  "theme": "jazz",
+  "paper": "a4",
+  "lang": "pt-PT",
+  "event": {
+    "title": "Noite de Jazz",
+    "subtitle": "Quarteto Maré Alta ao vivo",
+    "organiser": "Clube Armazém do Cais",
+    "date": "2027-04-23",
+    "time": "21:30",
+    "timezone": "Europe/Lisbon",
+    "venue": "Armazém do Cais",
+    "address": "Rua das Gáveas, Porto",
+    "webUrl": "https://example.com/armazem/jazz"
+  },
+  "welcome": "Boa noite e obrigado por vir. Esta noite tocamos músicas nossas, escritas ao longo do último ano, e uma ou duas surpresas. Peça uma bebida, sente-se perto e oiça.",
+  "items": [
+    { "type": "section", "title": "Primeira parte" },
+    { "title": "Maré Alta", "by": "Rui Valverde", "performers": "Quarteto completo", "minutes": 9 },
+    { "title": "Rua dos Cónegos", "by": "Inês Cardoso", "performers": "Saxofone e piano", "minutes": 7 },
+    { "title": "Nevoeiro às seis", "by": "Rui Valverde", "performers": "Quarteto completo", "minutes": 11, "note": "Uma balada escrita numa manhã de nevoeiro, junto ao rio." },
+    { "title": "Pedras do cais", "by": "Tomé Albuquerque", "performers": "Contrabaixo e bateria", "minutes": 6 },
+    { "type": "interval", "minutes": 15 },
+    { "type": "section", "title": "Segunda parte" },
+    { "title": "Último eléctrico", "by": "Inês Cardoso", "performers": "Quarteto completo", "minutes": 10 },
+    { "title": "Cinco da manhã", "by": "Rui Valverde", "performers": "Piano a solo", "minutes": 5 },
+    { "title": "Bis: Maré Baixa", "by": "Quarteto Maré Alta", "performers": "Com a convidada Carolina Brito, voz", "minutes": 8 }
+  ],
+  "people": [
+    {
+      "heading": "O quarteto",
+      "members": [
+        { "name": "Rui Valverde", "role": "Piano", "bio": "Compõe para o quarteto e dá aulas de piano no Porto." },
+        { "name": "Inês Cardoso", "role": "Saxofone tenor" },
+        { "name": "Tomé Albuquerque", "role": "Contrabaixo" },
+        { "name": "Leonor Pimentel", "role": "Bateria" }
+      ]
+    },
+    {
+      "heading": "Convidada",
+      "members": [{ "name": "Carolina Brito", "role": "Voz" }]
+    }
+  ],
+  "crew": [
+    { "role": "Som", "name": "Duarte Lopes" },
+    { "role": "Luz", "name": "Marta Seixas" },
+    { "role": "Bar", "name": "Equipa do Armazém" }
+  ],
+  "acknowledgements": "Obrigado a todos os que ajudaram a montar a sala, e a quem trouxe amigos.",
+  "sponsors": ["Tipografia da Ribeira", "Cervejeira Cais Velho"]
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "../schema/program-md.schema.json",
+  "kind": "ceremony",
+  "theme": "concert",
+  "paper": "letter",
+  "lang": "en-US",
+  "event": {
+    "title": "The Wedding of Nora and Ben",
+    "subtitle": "Nora Castellane and Benjamin Archer",
+    "organiser": "With love from their families",
+    "date": "2027-09-18",
+    "time": "15:00",
+    "timezone": "America/Chicago",
+    "venue": "Linden Grove Chapel",
+    "address": "Ashby Road",
+    "webUrl": "https://example.com/nora-and-ben"
+  },
+  "welcome": "Thank you for being here. Every person in this room has helped us become who we are. We are glad to share this day with you.",
+  "items": [
+    { "type": "moment", "title": "Prelude", "subtitle": "Quiet music while guests take their seats", "minutes": 15 },
+    { "title": "Canon in D", "by": "Johann Pachelbel", "performers": "Processional: the wedding party", "minutes": 5 },
+    { "type": "speech", "title": "Welcome", "performers": "The Reverend Alma Whitcombe", "minutes": 4 },
+    {
+      "type": "reading",
+      "title": "Sonnet 116",
+      "by": "William Shakespeare",
+      "performers": "Read by Theodora Castellane",
+      "minutes": 3,
+      "text": "Let me not to the marriage of true minds\nAdmit impediments. Love is not love\nWhich alters when it alteration finds,\nOr bends with the remover to remove:\nO no! it is an ever-fixed mark\nThat looks on tempests and is never shaken;\nIt is the star to every wandering bark,\nWhose worth's unknown, although his height be taken.\n\nLove's not Time's fool, though rosy lips and cheeks\nWithin his bending sickle's compass come;\nLove alters not with his brief hours and weeks,\nBut bears it out even to the edge of doom.\nIf this be error and upon me proved,\nI never writ, nor no man ever loved."
+    },
+    {
+      "type": "hymn",
+      "title": "Love Divine, All Loves Excelling",
+      "by": "Charles Wesley",
+      "performers": "All stand and sing the first verse",
+      "minutes": 4,
+      "text": "Love divine, all loves excelling,\nJoy of heaven, to earth come down;\nFix in us thy humble dwelling;\nAll thy faithful mercies crown!\nJesu, thou art all compassion,\nPure, unbounded love thou art;\nVisit us with thy salvation;\nEnter every trembling heart."
+    },
+    { "type": "moment", "title": "The vows", "minutes": 6 },
+    { "type": "moment", "title": "The exchange of rings", "minutes": 4 },
+    { "type": "moment", "title": "The pronouncement", "minutes": 2 },
+    { "title": "Ode to Joy", "by": "Ludwig van Beethoven", "performers": "Recessional: the couple leads the way out", "minutes": 4 }
+  ],
+  "people": [
+    {
+      "heading": "The wedding party",
+      "members": [
+        { "name": "Theodora Castellane", "role": "Maid of honor" },
+        { "name": "Marcus Archer", "role": "Best man" },
+        { "name": "Lucia Ferreira", "role": "Bridesmaid" },
+        { "name": "Joel Andersen", "role": "Groomsman" },
+        { "name": "Imani Brooks", "role": "Flower girl" },
+        { "name": "Caleb Archer", "role": "Ring bearer" }
+      ]
+    },
+    {
+      "heading": "Officiant and music",
+      "members": [
+        { "name": "The Reverend Alma Whitcombe", "role": "Officiant" },
+        { "name": "Henrik Solvang", "role": "Organ" },
+        { "name": "The Linden Grove Quartet", "role": "Strings" }
+      ]
+    }
+  ],
+  "crew": [
+    { "role": "Flowers", "name": "Wren and Willow Florists" },
+    { "role": "Ushers", "name": "Tomas Ruiz and Priya Anand" },
+    { "role": "Photography", "name": "Eleanor Quill" }
+  ],
+  "acknowledgements": "We thank the chapel volunteers, our parents, and everyone who traveled to be with us. A reception follows at the Ashby Road Pavilion.",
+  "sponsors": []
+}

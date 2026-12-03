@@ -1,0 +1,115 @@
+{
+  "$schema": "../schema/program-md.schema.json",
+  "kind": "concert",
+  "theme": "concert",
+  "paper": "a4",
+  "lang": "en",
+  "event": {
+    "title": "Spring Concert",
+    "subtitle": "Mozart, Grieg and Dvořák",
+    "organiser": "Harbourside Chamber Orchestra",
+    "date": "2027-03-12",
+    "time": "19:30",
+    "timezone": "Europe/London",
+    "venue": "St Brannock's Hall",
+    "address": "Marlow Quay",
+    "webUrl": "https://example.com/hco/spring"
+  },
+  "welcome": "Good evening, and thank you for coming. Tonight we play three works that we love, and that we have rehearsed together since January.\n\nThe orchestra is made up of volunteers from across the town. Our soloist, Tomasz Verhaegen, joins us for the Mozart. We hope you enjoy the evening.",
+  "items": [
+    { "type": "section", "title": "Part One" },
+    {
+      "title": "Overture to The Marriage of Figaro, K. 492",
+      "by": "Wolfgang Amadeus Mozart",
+      "performers": "Harbourside Chamber Orchestra, conducted by Imogen Hale",
+      "minutes": 4
+    },
+    {
+      "title": "Clarinet Concerto in A major, K. 622",
+      "by": "Wolfgang Amadeus Mozart",
+      "performers": "Tomasz Verhaegen, clarinet",
+      "minutes": 28,
+      "note": "Mozart wrote this concerto in 1791, the last year of his life, for the clarinettist Anton Stadler. It was one of his final completed works.",
+      "text": "I. Allegro\nII. Adagio\nIII. Rondo: Allegro"
+    },
+    { "type": "interval", "minutes": 20 },
+    { "type": "section", "title": "Part Two" },
+    {
+      "title": "Holberg Suite, Op. 40",
+      "by": "Edvard Grieg",
+      "performers": "Strings of the Harbourside Chamber Orchestra",
+      "minutes": 20,
+      "text": "Praeludium\nSarabande\nGavotte\nAir\nRigaudon"
+    },
+    {
+      "title": "Serenade for Strings in E major, Op. 22",
+      "by": "Antonín Dvořák",
+      "performers": "Harbourside Chamber Orchestra, conducted by Imogen Hale",
+      "minutes": 30,
+      "note": "Dvořák wrote this serenade in the spring of 1875. It is warm, lyrical and built from long, singing lines.",
+      "text": "I. Moderato\nII. Tempo di valse\nIII. Scherzo: Vivace\nIV. Larghetto\nV. Finale: Allegro vivace"
+    }
+  ],
+  "people": [
+    {
+      "heading": "Conductor and soloist",
+      "members": [
+        { "name": "Imogen Hale", "role": "Music Director", "bio": "Imogen has led the orchestra since 2019. She also teaches violin at a local secondary school." },
+        { "name": "Tomasz Verhaegen", "role": "Clarinet", "bio": "Tomasz plays with several chamber groups and teaches clarinet in the town. This is his third concert with the orchestra." }
+      ]
+    },
+    {
+      "heading": "First violins",
+      "members": [
+        { "name": "Elena Marsh", "role": "Leader" },
+        { "name": "Dev Anand Rao" },
+        { "name": "Sofia Lindqvist" },
+        { "name": "Callum Ferris" },
+        { "name": "Mei-Ling Zhou" }
+      ]
+    },
+    {
+      "heading": "Second violins",
+      "members": [
+        { "name": "Hannah Okafor", "role": "Principal" },
+        { "name": "Peter Dunmore" },
+        { "name": "Aisha Rahman" },
+        { "name": "Jonas Weber" }
+      ]
+    },
+    {
+      "heading": "Violas",
+      "members": [
+        { "name": "Rosalind Teague", "role": "Principal" },
+        { "name": "Miguel Carvalho" },
+        { "name": "Beatrix Holm" }
+      ]
+    },
+    {
+      "heading": "Cellos and double bass",
+      "members": [
+        { "name": "Oluwaseun Bright", "role": "Principal cello" },
+        { "name": "Katarina Novak", "role": "Cello" },
+        { "name": "Edmund Pryce", "role": "Cello" },
+        { "name": "Linnea Åberg", "role": "Double bass" }
+      ]
+    },
+    {
+      "heading": "Winds and horns",
+      "members": [
+        { "name": "Farid Haddad", "role": "Oboe" },
+        { "name": "Clara Beaumont", "role": "Oboe" },
+        { "name": "Walter Osei", "role": "Horn" },
+        { "name": "Ingrid Solberg", "role": "Horn" }
+      ]
+    }
+  ],
+  "crew": [
+    { "role": "Concert manager", "name": "Priya Nandakumar" },
+    { "role": "Stage manager", "name": "Gareth Lloyd" },
+    { "role": "Front of house", "name": "Marlow Quay Friends of Music" },
+    { "role": "Programme design", "name": "Tess Armitage" }
+  ],
+  "acknowledgements": "The orchestra thanks the volunteers who set out the hall, the church wardens of St Brannock's, and everyone who came to rehearsals with tea and patience.",
+  "sponsors": ["The Whitlow Trust", "Gannet Lane Printers", "Marlow Quay Business Group"]
+}

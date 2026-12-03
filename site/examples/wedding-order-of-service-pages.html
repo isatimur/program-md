@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en-US" dir="ltr" data-fit="pending" data-pages="8" data-sheets="2" data-format="pages">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Wedding of Nora and Ben · Order of service</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;display=swap">
+<style>
+@page{size:139.7mm 215.9mm;margin:0}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#cdcec9;color:#111;font:15px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+.stage{display:flex;flex-direction:column;align-items:center;gap:30px;padding:28px 16px 64px}
+.stage.reading{flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:26px}
+.guide{max-width:46em;text-align:center;color:#33352f;font-size:14px;line-height:1.5}
+.guide b{font-weight:600}
+.spread-wrap{display:flex;flex-direction:column;align-items:center;gap:8px}
+.spread-wrap>p{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#4b4d46}
+.spread{display:flex;flex:none;width:var(--sw);height:var(--ph);box-shadow:0 1px 2px rgba(0,0,0,.12),0 18px 42px rgba(0,0,0,.2)}
+.page{position:relative;flex:none;width:var(--pw);height:var(--ph);overflow:hidden;font-size:calc(var(--k) * var(--scale,1) * var(--base,9.5pt));line-height:1.4;
+  background:var(--paper);color:var(--ink);font-family:var(--text);overflow-wrap:anywhere;font-kerning:normal;font-variant-numeric:lining-nums}
+.stage.reading .page,.stage.single .page{box-shadow:0 1px 2px rgba(0,0,0,.12),0 18px 42px rgba(0,0,0,.2)}
+.page-sheet{width:var(--pw);height:var(--ph);font-size:calc(var(--k) * var(--scale,1) * var(--base,8.4pt))}
+.art{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.p-inner{position:absolute;inset:0;display:flex;flex-direction:column;padding:var(--pt,3.4em) var(--pout,3.8em) var(--pb,4.2em) var(--pin,4.6em)}
+.page[data-side=left] .p-inner{padding-left:var(--pout,3.8em);padding-right:var(--pin,4.6em)}
+.runhead{flex:none;margin-bottom:1.8em;text-align:center}
+.p-main{flex:1 1 auto;min-height:0;overflow:hidden}
+.folio{position:absolute;bottom:1.9em;font-variant-numeric:lining-nums}
+.page[data-side=right] .folio{right:var(--pout,3.8em)}
+.page[data-side=left] .folio{left:var(--pout,3.8em)}
+.cover,.back{position:absolute;inset:0;display:flex;flex-direction:column;overflow:hidden}
+.blk-h{font-size:1em}
+.prose p+p{margin-top:.7em}
+.glance{margin-bottom:1.8em}
+.glance dl{display:grid;grid-template-columns:auto 1fr;gap:.55em 1.2em;margin-top:1em}
+.g-row{display:contents}
+.glance dt{white-space:nowrap}
+.welcome,.thanks,.contents{margin-bottom:1.8em}
+.welcome .prose,.thanks .prose{margin-top:.9em}
+.contents ol{list-style:none;margin-top:1em}
+.contents a{display:flex;align-items:baseline;gap:.6em;color:inherit;text-decoration:none;padding:.28em 0}
+.c-lead{flex:1;min-width:1em;border-bottom:1px dotted currentColor;opacity:.4;transform:translateY(-.25em)}
+.sec{display:block;margin:0 0 1.1em}
+.sec-s{display:block}
+.entry{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:1.1em;margin-bottom:1.15em;break-inside:avoid}
+.entry.has-time{grid-template-columns:auto minmax(0,1fr) auto}
+.e-main{min-width:0}
+.e-dur,.e-time{white-space:nowrap}
+.e-text{margin-top:.55em}
+.e-text .stanza+.stanza{margin-top:.6em}
+.e-note{margin-top:.45em}
+.e-note p+p{margin-top:.5em}
+.interval{display:flex;align-items:center;justify-content:space-between;gap:1em;margin:0 0 1.15em}
+.group{margin-bottom:1.5em}
+.g-head small{font-weight:400;opacity:.65;margin-inline-start:.6em}
+.roll{list-style:none;margin-top:.8em}
+.group .roll{columns:var(--cols,1);column-gap:2.2em}
+.p{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .55em;break-inside:avoid;padding:.1em 0}
+.p-name{order:1}
+.p-lead{order:2;display:none;flex:1 1 1em;min-width:1em;align-self:end;margin-bottom:.35em}
+.p-role{order:3}
+.p-bio{order:4;flex-basis:100%;margin-top:.15em}
+.qr{width:7.2em;height:7.2em}
+.qr-svg{display:block;width:100%;height:100%}
+.lines{margin-top:1.2em;height:calc(100% - 3em);background-image:linear-gradient(to bottom,transparent calc(100% - 1px),currentColor 0);background-size:100% 2.1em;opacity:.22}
+.s-inner{position:absolute;inset:0;display:flex;flex-direction:column;padding:var(--spt,3.2em) var(--spx,3.4em)}
+.s-cols{flex:1 1 auto;min-height:0;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:0 2.6em;align-content:start}
+.s-order,.s-side{min-width:0}
+.s-foot{flex:none}
+.s-foot .b-qr{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto;column-gap:.9em;align-items:center;justify-items:start}
+.s-foot .qr{grid-row:1/3}
+.s-foot .b-url{word-break:break-all}
+.s-run{max-width:55%}
+.page-sheet .entry{margin-bottom:.8em}
+.page-sheet .group{margin-bottom:1.1em}
+.page-sheet .group .roll{columns:1}
+.preview{display:flex;flex-direction:column;align-items:center;gap:14px}
+.preview-pair{display:flex;gap:16px;align-items:flex-start}
+.preview figcaption{font:600 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#55584f;font-weight:400}
+@media screen and (max-width:900px){.stage{padding-left:6px;padding-right:6px}}
+@media print{
+  html,body{background:none;width:auto;height:auto}
+  .stage,.stage.reading,.stage.single{display:block;padding:0;gap:0}
+  .guide,.spread-wrap>p,.preview figcaption{display:none}
+  .spread-wrap{display:block}
+  .spread,.stage.reading .page,.stage.single .page{box-shadow:none}
+  .spread-wrap,.stage.reading .page,.stage.single .page{break-after:page;break-inside:avoid}
+  .spread-wrap:last-child,.stage.reading .page:last-child,.stage.single .page:last-child{break-after:auto}
+}
+.theme-concert{--paper:#fbfaf6;--ink:#1b2238;--muted:#5d6477;--accent:#8a6a2c;--gold:#b8934a;--navy:#111a33;--ivory:#f6efe0;--line:#d8d1bf;
+  --display:"Cormorant Garamond","Cormorant",Georgia,"Times New Roman",serif;--text:"EB Garamond","Cormorant Garamond",Georgia,"Times New Roman",serif;--base:10.4pt;--cols:2}
+.theme-concert .page-cover,.theme-concert .page-back{background:radial-gradient(ellipse at 50% 0,#1f2c57 0,#111a33 62%,#0b1126 100%);color:var(--ivory)}
+.theme-concert .page-cover::before,.theme-concert .page-back::before{content:"";position:absolute;inset:1.5em;border:1px solid var(--gold);z-index:2;pointer-events:none}
+.theme-concert .page-cover::after,.theme-concert .page-back::after{content:"";position:absolute;inset:2em;border:.5px solid rgba(184,147,74,.55);z-index:2;pointer-events:none}
+.theme-concert .cover{align-items:center;justify-content:center;text-align:center;padding:5em 4.4em 6em;z-index:1}
+.theme-concert .cover::before{content:"";position:absolute;inset:14% 6% 20%;background:radial-gradient(ellipse at 50% 50%,rgba(14,22,45,.92) 0,rgba(14,22,45,.7) 45%,rgba(14,22,45,0) 72%);z-index:-1}
+.theme-concert .c-kind,.theme-concert .c-venue,.theme-concert .c-org{font-variant:all-small-caps;letter-spacing:.34em;text-transform:lowercase}
+.theme-concert .c-kind{color:var(--gold);font-size:1.02em;margin-bottom:2.2em}
+.theme-concert .c-title{font-family:var(--display);font-style:italic;font-weight:500;font-size:3.3em;line-height:1.02;color:var(--ivory);letter-spacing:-.005em;text-wrap:balance}
+.theme-concert .c-title::after{content:"";display:block;width:9em;height:1px;margin:.55em auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.theme-concert .c-sub{font-family:var(--display);font-style:italic;font-size:1.45em;margin-top:.9em;color:#e4d9bf}
+.theme-concert .c-meta{margin-top:3em;display:grid;gap:.35em}
+.theme-concert .c-date{font-variant:all-small-caps;letter-spacing:.24em;text-transform:lowercase;color:var(--ivory);font-size:1.05em}
+.theme-concert .c-venue{color:var(--gold);font-size:.98em}
+.theme-concert .c-org{position:absolute;bottom:4.4em;left:0;right:0;color:#b9b3a1;font-size:.9em}
+.theme-concert .back{align-items:center;justify-content:center;gap:2.4em;text-align:center;padding:4.6em 4em;z-index:1}
+.theme-concert .b-sponsors h2{color:var(--gold);font-variant:all-small-caps;letter-spacing:.34em;text-transform:lowercase;font-size:1em;font-weight:600}
+.theme-concert .b-sponsors ul{list-style:none;margin-top:1em;display:grid;gap:.35em;font-style:italic;font-size:1.05em;color:var(--ivory)}
+.theme-concert .b-qr{display:grid;justify-items:center;gap:.7em}
+.theme-concert .qr{padding:.7em;background:var(--ivory);width:8.6em;height:8.6em}
+.theme-concert .b-qr-cap{font-variant:all-small-caps;letter-spacing:.22em;text-transform:lowercase;color:var(--gold);font-size:.9em}
+.theme-concert .b-url{font-size:.85em;color:#cfc7b2;letter-spacing:.03em}
+.theme-concert .b-foot{display:grid;gap:.25em;font-variant:all-small-caps;letter-spacing:.2em;text-transform:lowercase;font-size:.88em;color:#b9b3a1}
+.theme-concert .runhead{font-variant:all-small-caps;letter-spacing:.26em;text-transform:lowercase;font-size:.84em;color:var(--accent);border-bottom:1px solid var(--line);padding-bottom:.9em}
+.theme-concert .folio{font-style:italic;font-size:.9em;color:var(--muted);font-variant-numeric:oldstyle-nums}
+.theme-concert .blk-h{display:flex;align-items:center;gap:1em;justify-content:center;font-family:var(--display);font-variant:all-small-caps;letter-spacing:.3em;text-transform:lowercase;font-size:1.08em;font-weight:600;color:var(--accent)}
+.theme-concert .blk-h::before,.theme-concert .blk-h::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.theme-concert .blk-h::after{transform:scaleX(-1)}
+.theme-concert .glance dt{font-variant:all-small-caps;letter-spacing:.2em;text-transform:lowercase;color:var(--accent);text-align:end}
+.theme-concert .glance dd{font-size:1.02em}
+.theme-concert .contents a{font-size:1.04em}
+.theme-concert .c-n{font-variant-numeric:oldstyle-nums;font-style:italic}
+.theme-concert .welcome .prose,.theme-concert .thanks .prose{font-size:1.02em;text-align:center;font-style:italic}
+.theme-concert .sec{text-align:center;margin:1.5em 0 1.3em}
+.theme-concert .sec::before{content:"";display:block;width:.5em;height:.5em;margin:0 auto .7em;background:var(--gold);transform:rotate(45deg)}
+.theme-concert .sec-t{font-family:var(--display);font-style:italic;font-size:1.9em;font-weight:500;line-height:1.1;color:var(--ink)}
+.theme-concert .sec-s{font-variant:all-small-caps;letter-spacing:.24em;text-transform:lowercase;color:var(--accent);margin-top:.5em;font-size:.95em}
+.theme-concert .entry{grid-template-columns:minmax(0,1fr);text-align:center;margin-bottom:1.5em}
+.theme-concert .e-main{display:flex;flex-direction:column;align-items:center}
+.theme-concert .e-kind{order:-3;font-variant:all-small-caps;letter-spacing:.3em;text-transform:lowercase;color:var(--accent);font-size:.88em;margin-bottom:.15em}
+.theme-concert .e-time{color:var(--accent);font-variant:all-small-caps;letter-spacing:.2em;text-transform:lowercase;margin-bottom:.15em}
+.theme-concert .e-by{order:-2;font-variant:all-small-caps;letter-spacing:.24em;text-transform:lowercase;color:var(--accent);font-size:.98em}
+.theme-concert .e-title{font-family:var(--display);font-style:italic;font-weight:500;font-size:1.62em;line-height:1.1;color:var(--ink);text-wrap:balance}
+.theme-concert .e-sub{font-style:italic;color:var(--muted);margin-top:.15em}
+.theme-concert .e-perf{font-style:italic;color:var(--muted);margin-top:.3em;font-size:.97em}
+.theme-concert .e-dur{font-size:.88em;color:var(--muted);font-style:italic;margin-top:.25em}
+.theme-concert .e-note{text-align:center;font-size:.95em;max-width:27em;margin-inline:auto;hyphens:auto;color:#2a3047;margin-top:.7em}
+.theme-concert .e-text{text-align:left;font-style:italic;font-size:.97em;display:inline-block;align-self:center;color:#2a3047}
+.theme-concert .interval{margin:1.6em 0 1.7em;color:var(--accent);font-variant:all-small-caps;letter-spacing:.3em;text-transform:lowercase;font-size:1.02em}
+.theme-concert .interval::before,.theme-concert .interval::after{content:"";flex:1;height:1px;background:var(--gold)}
+.theme-concert .interval .i-dur{font-style:italic;text-transform:none;letter-spacing:.04em;font-variant:normal;color:var(--muted)}
+.theme-concert .p-lead{display:block;border-bottom:1px dotted #aaa38e}
+.theme-concert .p-name{font-size:1.02em}
+.theme-concert .p-role{font-style:italic;color:var(--muted);font-size:.95em}
+.theme-concert .p-bio{font-style:italic;font-size:.9em;color:#3b4258}
+.theme-concert .group-crew .roll{columns:1}
+.theme-concert .group-crew .p-role{order:1;font-style:normal;font-variant:all-small-caps;letter-spacing:.14em;text-transform:lowercase;color:var(--accent)}
+.theme-concert .group-crew .p-name{order:3}
+.theme-concert .lines{color:var(--ink)}
+.theme-concert .cover-sheet{display:block;text-align:center;border-bottom:1px solid var(--gold);padding-bottom:1.3em;margin-bottom:1.6em;box-shadow:0 3px 0 -2px var(--paper),0 4px 0 -2px var(--gold)}
+.theme-concert .cover-sheet .c-kind{color:var(--accent);margin-bottom:.8em}
+.theme-concert .cover-sheet .c-title{color:var(--ink);font-size:3.1em}
+.theme-concert .cover-sheet .c-title::after{display:none}
+.theme-concert .cover-sheet .c-sub{color:var(--muted)}
+.theme-concert .cover-sheet .c-meta{margin-top:1.1em;display:flex;gap:1.4em;justify-content:center;flex-wrap:wrap}
+.theme-concert .cover-sheet .c-date{color:var(--ink)}
+.theme-concert .cover-sheet .c-venue{color:var(--accent)}
+.theme-concert .cover-sheet .c-org{position:static;color:var(--muted);margin-top:.7em}
+.theme-concert .page-sheet{--base:8.8pt}
+.theme-concert .page-sheet .b-sponsors h2{color:var(--accent)}
+.theme-concert .page-sheet .b-sponsors ul{list-style:none;display:flex;flex-wrap:wrap;gap:.2em 1.2em;margin-top:.6em;font-style:italic;color:var(--ink)}
+.theme-concert .page-sheet .sec{margin:.9em 0 .8em}
+.theme-concert .page-sheet .sec::before{display:none}
+.theme-concert .page-sheet .sec-t{font-size:1.45em}
+.theme-concert .page-sheet .e-title{font-size:1.28em}
+.theme-concert .page-sheet .entry{margin-bottom:.9em}
+.theme-concert .page-sheet .roll{margin-top:.45em}
+.theme-concert .page-sheet .group{margin-bottom:.9em}
+.theme-concert .page-sheet .p{padding:0}
+.theme-concert .page-sheet .thanks .prose{font-size:.95em}
+.theme-concert .cover-sheet .c-title{font-size:2.5em}
+.theme-concert .s-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:1.4em;border-top:1px solid var(--line);padding-top:.9em;margin-top:.8em;font-style:italic;color:var(--muted)}
+.theme-concert .s-foot .qr{width:5.2em;height:5.2em;padding:0;background:none}
+.theme-concert .s-foot .b-qr{text-align:start}
+.theme-concert .s-foot .b-qr-cap{color:var(--accent)}
+.theme-concert .s-foot .b-url{color:var(--muted);display:block}
+.theme-concert .w-hero{background:radial-gradient(ellipse at 50% 0,#1f2c57 0,#111a33 70%);color:var(--ivory);text-align:center;padding:4rem 0 3.4rem}
+.theme-concert .w-hero .web-cover{background:radial-gradient(ellipse at 50% 55%,rgba(14,22,45,.88) 0,rgba(14,22,45,.55) 50%,rgba(14,22,45,0) 75%)}
+.theme-concert .web-cover{display:grid;grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}
+.theme-concert .w-hero .c-date{letter-spacing:.14em;font-size:.95rem}
+.theme-concert .w-hero .c-kind{color:var(--gold);font-size:1rem;margin-bottom:1.6rem}
+.theme-concert .w-hero .c-title{font-size:clamp(2.5rem,12vw,3.6rem)}
+.theme-concert .w-hero .c-meta{margin-top:2rem}
+.theme-concert .w-hero .c-run{margin-top:1.6rem;font-style:italic;color:#cfc7b2;font-size:.95rem}
+.theme-concert .w-nav a{border-color:var(--line);color:var(--accent);font-variant:all-small-caps;letter-spacing:.14em;text-transform:lowercase;font-size:1rem}
+.theme-concert .w-sec .blk-h{font-size:1.15rem}
+.theme-concert.web .e-title{font-size:1.5rem}
+.theme-concert .w-foot{text-align:center}
+.theme-concert .w-foot .cal{justify-self:center;color:var(--accent);font-variant:all-small-caps;letter-spacing:.2em;text-transform:lowercase}
+</style>
+</head>
+<body>
+<div class="doc theme-concert" style="--pw:139.7mm;--ph:215.9mm;--sw:279.4mm;--k:0.9407"><main class="stage reading"><p class="guide"><b>Pages in reading order, for review on a screen.</b> To print a booklet, use the booklet file: it sets the sheets in the right order.</p>
+<section class="page page-cover" id="page-1" data-page="1" data-side="right"><div class="art" aria-hidden="true"><svg viewBox="0 0 100 140" preserveAspectRatio="xMidYMax slice" fill="none" stroke="#b8934a" stroke-width=".14"><g opacity=".34"><line x1="50" y1="140" x2="-138.96" y2="120.14"/><line x1="50" y1="140" x2="-137.11" y2="107.01"/><line x1="50" y1="140" x2="-134.36" y2="94.03"/><line x1="50" y1="140" x2="-130.70" y2="81.29"/><line x1="50" y1="140" x2="-126.16" y2="68.82"/><line x1="50" y1="140" x2="-120.77" y2="56.71"/><line x1="50" y1="140" x2="-114.54" y2="45.00"/><line x1="50" y1="140" x2="-107.52" y2="33.75"/><line x1="50" y1="140" x2="-99.72" y2="23.02"/><line x1="50" y1="140" x2="-91.20" y2="12.87"/><line x1="50" y1="140" x2="-81.99" y2="3.33"/><line x1="50" y1="140" x2="-72.13" y2="-5.55"/><line x1="50" y1="140" x2="-61.68" y2="-13.71"/><line x1="50" y1="140" x2="-50.68" y2="-21.13"/><line x1="50" y1="140" x2="-39.20" y2="-27.76"/><line x1="50" y1="140" x2="-27.28" y2="-33.57"/><line x1="50" y1="140" x2="-14.98" y2="-38.54"/><line x1="50" y1="140" x2="-2.37" y2="-42.64"/><line x1="50" y1="140" x2="10.50" y2="-45.85"/><line x1="50" y1="140" x2="23.56" y2="-48.15"/><line x1="50" y1="140" x2="36.75" y2="-49.54"/><line x1="50" y1="140" x2="50.00" y2="-50.00"/><line x1="50" y1="140" x2="63.25" y2="-49.54"/><line x1="50" y1="140" x2="76.44" y2="-48.15"/><line x1="50" y1="140" x2="89.50" y2="-45.85"/><line x1="50" y1="140" x2="102.37" y2="-42.64"/><line x1="50" y1="140" x2="114.98" y2="-38.54"/><line x1="50" y1="140" x2="127.28" y2="-33.57"/><line x1="50" y1="140" x2="139.20" y2="-27.76"/><line x1="50" y1="140" x2="150.68" y2="-21.13"/><line x1="50" y1="140" x2="161.68" y2="-13.71"/><line x1="50" y1="140" x2="172.13" y2="-5.55"/><line x1="50" y1="140" x2="181.99" y2="3.33"/><line x1="50" y1="140" x2="191.20" y2="12.87"/><line x1="50" y1="140" x2="199.72" y2="23.02"/><line x1="50" y1="140" x2="207.52" y2="33.75"/><line x1="50" y1="140" x2="214.54" y2="45.00"/><line x1="50" y1="140" x2="220.77" y2="56.71"/><line x1="50" y1="140" x2="226.16" y2="68.82"/><line x1="50" y1="140" x2="230.70" y2="81.29"/><line x1="50" y1="140" x2="234.36" y2="94.03"/><line x1="50" y1="140" x2="237.11" y2="107.01"/><line x1="50" y1="140" x2="238.96" y2="120.14"/></g><g opacity=".6" stroke-width=".2"><circle cx="50" cy="140" r="18"/><circle cx="50" cy="140" r="32"/><circle cx="50" cy="140" r="46"/><circle cx="50" cy="140" r="60"/><circle cx="50" cy="140" r="74"/></g></svg></div><div class="cover fit">
+<p class="c-kind" dir="auto">Order of service</p>
+<h1 class="c-title" dir="auto">The Wedding of Nora and Ben</h1>
+<p class="c-sub" dir="auto">Nora Castellane and Benjamin Archer</p>
+<div class="c-meta"><p class="c-date" dir="auto">Saturday, September 18, 2027 · 3:00 PM CDT</p><p class="c-venue" dir="auto">Linden Grove Chapel</p></div>
+<p class="c-org" dir="auto">With love from their families</p>
+</div></section>
+<section class="page page-flow" id="page-2" data-page="2" data-side="left"><div class="art" aria-hidden="true"></div><div class="p-inner"><header class="runhead" dir="auto">The Wedding of Nora and Ben</header><div class="p-main fit"><div class="glance"><h2 class="blk-h">At a glance</h2><dl><div class="g-row"><dt>Date</dt><dd dir="auto">Saturday, September 18, 2027</dd></div><div class="g-row"><dt>Time</dt><dd dir="auto">3:00 PM CDT</dd></div><div class="g-row"><dt>Venue</dt><dd dir="auto">Linden Grove Chapel, Ashby Road</dd></div><div class="g-row"><dt>Presented by</dt><dd dir="auto">With love from their families</dd></div></dl></div>
+<nav class="contents" aria-label="Contents"><h2 class="blk-h">Contents</h2><ol><li><a href="#page-2"><span class="c-t" dir="auto">Running order</span><span class="c-lead" aria-hidden="true"></span><span class="c-n">2</span></a></li><li><a href="#page-4"><span class="c-t" dir="auto">Taking part</span><span class="c-lead" aria-hidden="true"></span><span class="c-n">4</span></a></li><li><a href="#page-5"><span class="c-t" dir="auto">Production team</span><span class="c-lead" aria-hidden="true"></span><span class="c-n">5</span></a></li><li><a href="#page-5"><span class="c-t" dir="auto">With thanks</span><span class="c-lead" aria-hidden="true"></span><span class="c-n">5</span></a></li></ol></nav>
+<div class="welcome"><h2 class="blk-h">Welcome</h2><div class="prose"><p dir="auto">Thank you for being here. Every person in this room has helped us become who we are. We are glad to share this day with you.</p></div></div>
+<article class="entry t-moment" data-type="moment" data-n="1">
+<div class="e-main"><h3 class="e-title" dir="auto">Prelude</h3><p class="e-sub" dir="auto">Quiet music while guests take their seats</p></div>
+</article>
+<article class="entry t-piece" data-type="piece" data-n="2">
+<div class="e-main"><h3 class="e-title" dir="auto">Canon in D</h3><p class="e-by" dir="auto">Johann Pachelbel</p><p class="e-perf" dir="auto">Processional: the wedding party</p></div>
+</article>
+<article class="entry t-speech" data-type="speech" data-n="3">
+<div class="e-main"><p class="e-kind">Address</p><h3 class="e-title" dir="auto">Welcome</h3><p class="e-perf" dir="auto">The Reverend Alma Whitcombe</p></div>
+</article></div></div><div class="folio">2</div></section>
+<section class="page page-flow" id="page-3" data-page="3" data-side="right"><div class="art" aria-hidden="true"></div><div class="p-inner"><header class="runhead" dir="auto">The Wedding of Nora and Ben</header><div class="p-main fit"><article class="entry t-reading" data-type="reading" data-n="4">
+<div class="e-main"><p class="e-kind">Reading</p><h3 class="e-title" dir="auto">Sonnet 116</h3><p class="e-by" dir="auto">William Shakespeare</p><p class="e-perf" dir="auto">Read by Theodora Castellane</p><div class="e-text"><p class="stanza" dir="auto">Let me not to the marriage of true minds<br>Admit impediments. Love is not love<br>Which alters when it alteration finds,<br>Or bends with the remover to remove:<br>O no! it is an ever-fixed mark<br>That looks on tempests and is never shaken;<br>It is the star to every wandering bark,<br>Whose worth&#39;s unknown, although his height be taken.</p><p class="stanza" dir="auto">Love&#39;s not Time&#39;s fool, though rosy lips and cheeks<br>Within his bending sickle&#39;s compass come;<br>Love alters not with his brief hours and weeks,<br>But bears it out even to the edge of doom.<br>If this be error and upon me proved,<br>I never writ, nor no man ever loved.</p></div></div>
+</article>
+<article class="entry t-hymn" data-type="hymn" data-n="5">
+<div class="e-main"><p class="e-kind">Hymn</p><h3 class="e-title" dir="auto">Love Divine, All Loves Excelling</h3><p class="e-by" dir="auto">Charles Wesley</p><p class="e-perf" dir="auto">All stand and sing the first verse</p><div class="e-text"><p class="stanza" dir="auto">Love divine, all loves excelling,<br>Joy of heaven, to earth come down;<br>Fix in us thy humble dwelling;<br>All thy faithful mercies crown!<br>Jesu, thou art all compassion,<br>Pure, unbounded love thou art;<br>Visit us with thy salvation;<br>Enter every trembling heart.</p></div></div>
+</article></div></div><div class="folio">3</div></section>
+<section class="page page-flow" id="page-4" data-page="4" data-side="left"><div class="art" aria-hidden="true"></div><div class="p-inner"><header class="runhead" dir="auto">The Wedding of Nora and Ben</header><div class="p-main fit"><article class="entry t-moment" data-type="moment" data-n="6">
+<div class="e-main"><h3 class="e-title" dir="auto">The vows</h3></div>
+</article>
+<article class="entry t-moment" data-type="moment" data-n="7">
+<div class="e-main"><h3 class="e-title" dir="auto">The exchange of rings</h3></div>
+</article>
+<article class="entry t-moment" data-type="moment" data-n="8">
+<div class="e-main"><h3 class="e-title" dir="auto">The pronouncement</h3></div>
+</article>
+<article class="entry t-piece" data-type="piece" data-n="9">
+<div class="e-main"><h3 class="e-title" dir="auto">Ode to Joy</h3><p class="e-by" dir="auto">Ludwig van Beethoven</p><p class="e-perf" dir="auto">Recessional: the couple leads the way out</p></div>
+</article>
+<section class="group"><h2 class="blk-h g-head" dir="auto">The wedding party</h2><ul class="roll"><li class="p"><span class="p-name" dir="auto">Theodora Castellane</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Maid of honor</span></li><li class="p"><span class="p-name" dir="auto">Marcus Archer</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Best man</span></li><li class="p"><span class="p-name" dir="auto">Lucia Ferreira</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Bridesmaid</span></li><li class="p"><span class="p-name" dir="auto">Joel Andersen</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Groomsman</span></li><li class="p"><span class="p-name" dir="auto">Imani Brooks</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Flower girl</span></li><li class="p"><span class="p-name" dir="auto">Caleb Archer</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Ring bearer</span></li></ul></section>
+<section class="group"><h2 class="blk-h g-head" dir="auto">Officiant and music</h2><ul class="roll"><li class="p"><span class="p-name" dir="auto">The Reverend Alma Whitcombe</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Officiant</span></li><li class="p"><span class="p-name" dir="auto">Henrik Solvang</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Organ</span></li><li class="p"><span class="p-name" dir="auto">The Linden Grove Quartet</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Strings</span></li></ul></section></div></div><div class="folio">4</div></section>
+<section class="page page-flow" id="page-5" data-page="5" data-side="right"><div class="art" aria-hidden="true"></div><div class="p-inner"><header class="runhead" dir="auto">The Wedding of Nora and Ben</header><div class="p-main fit"><section class="group group-crew"><h2 class="blk-h g-head" dir="auto">Production team</h2><ul class="roll"><li class="p"><span class="p-name" dir="auto">Wren and Willow Florists</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Flowers</span></li><li class="p"><span class="p-name" dir="auto">Tomas Ruiz and Priya Anand</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Ushers</span></li><li class="p"><span class="p-name" dir="auto">Eleanor Quill</span><span class="p-lead" aria-hidden="true"></span><span class="p-role" dir="auto">Photography</span></li></ul></section>
+<div class="thanks"><h2 class="blk-h">With thanks</h2><div class="prose"><p dir="auto">We thank the chapel volunteers, our parents, and everyone who traveled to be with us. A reception follows at the Ashby Road Pavilion.</p></div></div></div></div><div class="folio">5</div></section>
+<section class="page page-notes" id="page-6" data-page="6" data-side="left"><div class="art" aria-hidden="true"></div><div class="p-inner"><header class="runhead" dir="auto">The Wedding of Nora and Ben</header><div class="p-main"><h2 class="blk-h">Notes</h2><div class="lines"></div></div></div><div class="folio">6</div></section>
+<section class="page page-notes" id="page-7" data-page="7" data-side="right"><div class="art" aria-hidden="true"></div><div class="p-inner"><header class="runhead" dir="auto">The Wedding of Nora and Ben</header><div class="p-main"><h2 class="blk-h">Notes</h2><div class="lines"></div></div></div><div class="folio">7</div></section>
+<section class="page page-back" id="page-8" data-page="8" data-side="left"><div class="art" aria-hidden="true"><svg viewBox="0 0 100 140" preserveAspectRatio="xMidYMax slice" fill="none" stroke="#b8934a" stroke-width=".14"><g opacity=".34"><line x1="50" y1="140" x2="-138.96" y2="120.14"/><line x1="50" y1="140" x2="-135.13" y2="97.26"/><line x1="50" y1="140" x2="-128.54" y2="75.02"/><line x1="50" y1="140" x2="-119.29" y2="53.74"/><line x1="50" y1="140" x2="-107.52" y2="33.75"/><line x1="50" y1="140" x2="-93.39" y2="15.35"/><line x1="50" y1="140" x2="-77.13" y2="-1.20"/><line x1="50" y1="140" x2="-58.98" y2="-15.64"/><line x1="50" y1="140" x2="-39.20" y2="-27.76"/><line x1="50" y1="140" x2="-18.09" y2="-37.38"/><line x1="50" y1="140" x2="4.03" y2="-44.36"/><line x1="50" y1="140" x2="26.84" y2="-48.58"/><line x1="50" y1="140" x2="50.00" y2="-50.00"/><line x1="50" y1="140" x2="73.16" y2="-48.58"/><line x1="50" y1="140" x2="95.97" y2="-44.36"/><line x1="50" y1="140" x2="118.09" y2="-37.38"/><line x1="50" y1="140" x2="139.20" y2="-27.76"/><line x1="50" y1="140" x2="158.98" y2="-15.64"/><line x1="50" y1="140" x2="177.13" y2="-1.20"/><line x1="50" y1="140" x2="193.39" y2="15.35"/><line x1="50" y1="140" x2="207.52" y2="33.75"/><line x1="50" y1="140" x2="219.29" y2="53.74"/><line x1="50" y1="140" x2="228.54" y2="75.02"/><line x1="50" y1="140" x2="235.13" y2="97.26"/><line x1="50" y1="140" x2="238.96" y2="120.14"/></g><g opacity=".6" stroke-width=".2"><circle cx="50" cy="140" r="22"/><circle cx="50" cy="140" r="40"/><circle cx="50" cy="140" r="58"/></g></svg></div><div class="back fit"><div class="b-qr"><div class="qr"><svg class="qr-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges" role="img"><title>Read this programme on your phone</title><rect width="33" height="33" fill="#f6efe0"/><path d="M2 2h7v1h-7zM13 2h1v1h-1zM15 2h3v1h-3zM21 2h2v1h-2zM24 2h7v1h-7zM2 3h1v1h-1zM8 3h1v1h-1zM11 3h2v1h-2zM15 3h6v1h-6zM22 3h1v1h-1zM24 3h1v1h-1zM30 3h1v1h-1zM2 4h1v1h-1zM4 4h3v1h-3zM8 4h1v1h-1zM10 4h2v1h-2zM13 4h3v1h-3zM17 4h1v1h-1zM20 4h3v1h-3zM24 4h1v1h-1zM26 4h3v1h-3zM30 4h1v1h-1zM2 5h1v1h-1zM4 5h3v1h-3zM8 5h1v1h-1zM10 5h2v1h-2zM14 5h1v1h-1zM16 5h2v1h-2zM19 5h1v1h-1zM21 5h1v1h-1zM24 5h1v1h-1zM26 5h3v1h-3zM30 5h1v1h-1zM2 6h1v1h-1zM4 6h3v1h-3zM8 6h1v1h-1zM10 6h2v1h-2zM13 6h1v1h-1zM17 6h2v1h-2zM20 6h3v1h-3zM24 6h1v1h-1zM26 6h3v1h-3zM30 6h1v1h-1zM2 7h1v1h-1zM8 7h1v1h-1zM10 7h2v1h-2zM20 7h1v1h-1zM24 7h1v1h-1zM30 7h1v1h-1zM2 8h7v1h-7zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM18 8h1v1h-1zM20 8h1v1h-1zM22 8h1v1h-1zM24 8h7v1h-7zM10 9h2v1h-2zM13 9h2v1h-2zM16 9h1v1h-1zM18 9h1v1h-1zM21 9h2v1h-2zM2 10h1v1h-1zM4 10h5v1h-5zM13 10h2v1h-2zM18 10h4v1h-4zM24 10h5v1h-5zM2 11h4v1h-4zM7 11h1v1h-1zM9 11h2v1h-2zM14 11h4v1h-4zM19 11h4v1h-4zM24 11h3v1h-3zM30 11h1v1h-1zM2 12h1v1h-1zM5 12h4v1h-4zM10 12h3v1h-3zM15 12h4v1h-4zM22 12h2v1h-2zM25 12h2v1h-2zM3 13h5v1h-5zM9 13h1v1h-1zM12 13h1v1h-1zM15 13h1v1h-1zM17 13h1v1h-1zM21 13h3v1h-3zM25 13h1v1h-1zM27 13h1v1h-1zM29 13h1v1h-1zM2 14h1v1h-1zM5 14h1v1h-1zM7 14h3v1h-3zM11 14h1v1h-1zM14 14h1v1h-1zM16 14h2v1h-2zM19 14h1v1h-1zM21 14h1v1h-1zM27 14h2v1h-2zM2 15h4v1h-4zM9 15h1v1h-1zM11 15h1v1h-1zM13 15h1v1h-1zM17 15h2v1h-2zM20 15h2v1h-2zM23 15h4v1h-4zM30 15h1v1h-1zM2 16h2v1h-2zM6 16h1v1h-1zM8 16h1v1h-1zM10 16h1v1h-1zM12 16h2v1h-2zM20 16h1v1h-1zM22 16h1v1h-1zM24 16h5v1h-5zM3 17h1v1h-1zM5 17h2v1h-2zM11 17h2v1h-2zM14 17h1v1h-1zM16 17h1v1h-1zM18 17h1v1h-1zM22 17h2v1h-2zM26 17h1v1h-1zM29 17h1v1h-1zM4 18h1v1h-1zM6 18h5v1h-5zM13 18h2v1h-2zM19 18h1v1h-1zM21 18h1v1h-1zM27 18h2v1h-2zM2 19h4v1h-4zM10 19h2v1h-2zM14 19h4v1h-4zM19 19h8v1h-8zM28 19h1v1h-1zM30 19h1v1h-1zM2 20h1v1h-1zM7 20h4v1h-4zM12 20h2v1h-2zM15 20h3v1h-3zM19 20h1v1h-1zM22 20h1v1h-1zM26 20h1v1h-1zM28 20h1v1h-1zM2 21h1v1h-1zM11 21h5v1h-5zM18 21h1v1h-1zM20 21h3v1h-3zM29 21h1v1h-1zM2 22h1v1h-1zM4 22h6v1h-6zM11 22h2v1h-2zM14 22h1v1h-1zM16 22h1v1h-1zM19 22h1v1h-1zM21 22h6v1h-6zM28 22h3v1h-3zM10 23h1v1h-1zM12 23h1v1h-1zM14 23h1v1h-1zM18 23h1v1h-1zM20 23h1v1h-1zM22 23h1v1h-1zM26 23h5v1h-5zM2 24h7v1h-7zM12 24h1v1h-1zM14 24h1v1h-1zM17 24h2v1h-2zM21 24h2v1h-2zM24 24h1v1h-1zM26 24h3v1h-3zM2 25h1v1h-1zM8 25h1v1h-1zM10 25h2v1h-2zM13 25h2v1h-2zM16 25h3v1h-3zM20 25h3v1h-3zM26 25h1v1h-1zM29 25h1v1h-1zM2 26h1v1h-1zM4 26h3v1h-3zM8 26h1v1h-1zM10 26h3v1h-3zM14 26h1v1h-1zM17 26h1v1h-1zM19 26h2v1h-2zM22 26h5v1h-5zM28 26h2v1h-2zM2 27h1v1h-1zM4 27h3v1h-3zM8 27h1v1h-1zM10 27h2v1h-2zM14 27h1v1h-1zM16 27h1v1h-1zM18 27h6v1h-6zM25 27h1v1h-1zM27 27h4v1h-4zM2 28h1v1h-1zM4 28h3v1h-3zM8 28h1v1h-1zM10 28h1v1h-1zM13 28h1v1h-1zM16 28h2v1h-2zM23 28h7v1h-7zM2 29h1v1h-1zM8 29h1v1h-1zM13 29h1v1h-1zM15 29h2v1h-2zM22 29h1v1h-1zM24 29h4v1h-4zM29 29h1v1h-1zM2 30h7v1h-7zM10 30h2v1h-2zM14 30h1v1h-1zM17 30h1v1h-1zM19 30h1v1h-1zM21 30h1v1h-1zM23 30h4v1h-4zM28 30h1v1h-1z" fill="#111a33"/></svg></div><p class="b-qr-cap" dir="auto">Read this programme on your phone</p><p class="b-url">example.com/nora-and-ben</p></div><div class="b-foot"><p dir="auto">With love from their families</p><p dir="auto">Linden Grove Chapel, Ashby Road</p></div></div></section></main></div>
+<script>(function(){function over(p){return[].some.call(p.querySelectorAll('.fit'),function(f){return f.scrollHeight>f.clientHeight+1})}
+function fit(){var bad=0;document.querySelectorAll('.page').forEach(function(p){var s=1;p.style.setProperty('--scale','1');while(over(p)&&s>0.5){s=Math.round((s-0.02)*100)/100;p.style.setProperty('--scale',String(s))}p.setAttribute('data-scale',String(s));if(over(p))bad++});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok')}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

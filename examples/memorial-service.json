@@ -1,0 +1,60 @@
+{
+  "$schema": "../schema/program-md.schema.json",
+  "kind": "ceremony",
+  "theme": "memorial",
+  "paper": "a4",
+  "lang": "en",
+  "labels": { "organiser": "Hosted by" },
+  "event": {
+    "title": "Margaret Ellen Hartley",
+    "subtitle": "1941 to 2027",
+    "organiser": "The Hartley family",
+    "date": "2027-02-04",
+    "time": "11:00",
+    "timezone": "Europe/London",
+    "venue": "St Aldhelm's Church",
+    "address": "Wexcombe",
+    "webUrl": "https://example.com/hartley-service"
+  },
+  "welcome": "Thank you for coming to remember Margaret. She would want us to listen to good music, to be kind to one another, and to stay for tea.",
+  "items": [
+    { "type": "moment", "title": "Entrance", "subtitle": "Quiet organ music" },
+    { "type": "speech", "title": "Welcome and prayer", "performers": "The Reverend Colin Marsh" },
+    {
+      "type": "hymn",
+      "title": "Abide with Me",
+      "by": "Henry Francis Lyte",
+      "text": "Abide with me; fast falls the eventide;\nThe darkness deepens; Lord, with me abide.\nWhen other helpers fail and comforts flee,\nHelp of the helpless, O abide with me.\n\nSwift to its close ebbs out life's little day;\nEarth's joys grow dim, its glories pass away;\nChange and decay in all around I see;\nO thou who changest not, abide with me."
+    },
+    {
+      "type": "reading",
+      "title": "Remember",
+      "by": "Christina Rossetti",
+      "performers": "Read by Philippa Hartley",
+      "text": "Remember me when I am gone away,\nGone far away into the silent land;\nWhen you can no more hold me by the hand,\nNor I half turn to go yet turning stay.\nRemember me when no more day by day\nYou tell me of our future that you plann'd:\nOnly remember me; you understand\nIt will be late to counsel then or pray.\n\nYet if you should forget me for a while\nAnd afterwards remember, do not grieve:\nFor if the darkness and corruption leave\nA vestige of the thoughts that once I had,\nBetter by far you should forget and smile\nThan that you should remember and be sad."
+    },
+    { "type": "speech", "title": "Tribute", "subtitle": "Her life in the village", "performers": "Eleanor Hartley-Price, her granddaughter" },
+    { "type": "moment", "title": "A time of quiet", "subtitle": "Please stay seated" },
+    {
+      "type": "hymn",
+      "title": "The Lord's My Shepherd",
+      "by": "Scottish Psalter, 1650",
+      "text": "The Lord's my shepherd, I'll not want.\nHe makes me down to lie\nIn pastures green: he leadeth me\nThe quiet waters by.\n\nMy soul he doth restore again;\nAnd me to walk doth make\nWithin the paths of righteousness,\nEv'n for his own name's sake."
+    },
+    { "type": "speech", "title": "Commendation and blessing", "performers": "The Reverend Colin Marsh" },
+    { "type": "moment", "title": "Leaving", "subtitle": "Family first, then friends" }
+  ],
+  "people": [
+    {
+      "members": [
+        { "name": "The Reverend Colin Marsh", "role": "Leading the service" },
+        { "name": "Philippa Hartley", "role": "Reading" },
+        { "name": "Eleanor Hartley-Price", "role": "Tribute" },
+        { "name": "Gordon Whitlock", "role": "Organ" }
+      ]
+    }
+  ],
+  "crew": [{ "role": "Funeral directors", "name": "Pennyfeather and Sons" }],
+  "acknowledgements": "The family thanks you for coming. Refreshments follow at the Church Rooms. Donations in Margaret's memory may be given to the Wexcombe Garden Society.",
+  "sponsors": []
+}
